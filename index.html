@@ -157,7 +157,8 @@
 
         <div class="grid">
             <article class="card">
-                <img src="https://images.unsplash.com/photo-1590735210330-802d0d9e5a04?q=80&w=800&auto=format&fit=crop" alt="Ankara Gown">
+                <!-- FIXED ANKARA IMAGE -->
+                <img src="https://images.unsplash.com/photo-1583391733958-d25e07fac04f?q=80&w=800&auto=format&fit=crop" alt="Ankara Gown">
                 <div class="card-body">
                     <h3>Ankara Gowns</h3>
                     <p>Bold prints, tailored to your measurements for any event.</p>
@@ -175,7 +176,8 @@
             </article>
 
             <article class="card">
-                <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=800&auto=format&fit=crop" alt="Corporate Wear">
+                <!-- FIXED CORPORATE IMAGE (NO MORE MAKEUP) -->
+                <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop" alt="Corporate Wear">
                 <div class="card-body">
                     <h3>Corporate & Casual</h3>
                     <p>Smart everyday wear that fits perfectly and lasts long.</p>
@@ -294,42 +296,29 @@
 
     <!-- JavaScript for Interactivity -->
     <script>
-        // 1. Mobile Menu Toggle
         function toggleMenu() {
             document.getElementById('nav-menu').classList.toggle('active');
         }
 
-        // 2. FAQ Accordion
         function toggleFaq(element) {
             const item = element.parentElement;
             const isActive = item.classList.contains('active');
-            
-            // Close all others
             document.querySelectorAll('.faq-item').forEach(el => el.classList.remove('active'));
-            
-            // Toggle current
             if (!isActive) {
                 item.classList.add('active');
             }
         }
 
-        // 3. WhatsApp Form Submission
         function sendToWhatsApp(event) {
-            event.preventDefault(); // Stop page from reloading
-            
+            event.preventDefault();
             const name = document.getElementById('name').value;
             const style = document.getElementById('style').value;
             const details = document.getElementById('details').value;
-            const phone = "2348032485314"; // Client's number
-
-            // Build the message
+            const phone = "2348032485314"; 
             let message = `Hello Princess Apparel!%0A%0AMy name is *${name}*.%0A%0AI am interested in: *${style}*.`;
-            
             if (details !== "") {
                 message += `%0A%0AExtra Details: ${details}`;
             }
-
-            // Open WhatsApp
             window.open(`https://wa.me/${phone}?text=${message}`, '_blank');
         }
     </script>
