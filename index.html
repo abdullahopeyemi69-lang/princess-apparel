@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light only">
     <title>Princess Apparel | Custom Tailoring</title>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <style>
@@ -14,11 +15,12 @@
             --gold: #c9a227;
             --muted: #6f6560;
             --line: #e6ddd4;
+            color-scheme: light;
         }
 
         * { box-sizing: border-box; }
-        body { margin: 0; font-family: 'Inter', sans-serif; background: var(--cream); color: var(--ink); line-height: 1.65; }
-        h1, h2, h3 { font-family: 'Playfair Display', serif; margin: 0 0 10px; font-weight: 600; }
+        body { margin: 0; font-family: 'Inter', sans-serif; background-color: var(--cream) !important; color: var(--ink) !important; line-height: 1.65; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; margin: 0 0 10px; font-weight: 600; color: var(--ink); }
         h1 { font-size: 3rem; line-height: 1.1; }
         h2 { font-size: 2.2rem; }
         p { margin: 0 0 15px; }
@@ -27,7 +29,7 @@
         /* Header & Mobile Menu */
         header { position: sticky; top: 0; background: rgba(250, 246, 241, 0.95); border-bottom: 1px solid var(--line); padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; z-index: 50; }
         .brand { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 600; color: var(--ink); }
-        .mobile-menu-btn { display: none; font-size: 1.5rem; cursor: pointer; background: none; border: none; }
+        .mobile-menu-btn { display: none; font-size: 1.5rem; cursor: pointer; background: none; border: none; color: var(--ink); }
         nav { display: flex; gap: 20px; }
         nav a { color: var(--ink); font-weight: 500; font-size: 0.95rem; }
         nav a:hover { color: var(--plum); }
@@ -46,11 +48,11 @@
         .btn-full { width: 100%; padding: 15px; font-size: 1.1rem; border-radius: 8px; }
 
         /* Layout & Sections */
-        .section { padding: 80px 20px; max-width: 1100px; margin: 0 auto; }
+        .section { padding: 80px 20px; max-width: 1100px; margin: 0 auto; background-color: var(--cream); }
         .section-head { text-align: center; margin-bottom: 50px; }
         .section-head p { color: var(--muted); font-size: 1.1rem; }
         .eyebrow { text-transform: uppercase; letter-spacing: 2px; font-size: 0.8rem; font-weight: 600; color: var(--gold); margin-bottom: 10px; }
-        .bg-white { background: white; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+        .bg-white { background-color: white !important; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 
         /* About Section */
         .split { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
@@ -58,7 +60,7 @@
 
         /* Cards (Services) */
         .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
-        .card { background: white; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; transition: box-shadow 0.3s; }
+        .card { background-color: white; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; transition: box-shadow 0.3s; }
         .card:hover { box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
         .card img { width: 100%; height: 300px; object-fit: cover; }
         .card-body { padding: 25px; }
@@ -73,14 +75,14 @@
 
         /* Testimonials */
         .testimonial-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
-        .review { background: var(--cream); border-left: 4px solid var(--gold); padding: 25px; border-radius: 0 8px 8px 0; }
+        .review { background-color: var(--cream); border-left: 4px solid var(--gold); padding: 25px; border-radius: 0 8px 8px 0; }
         .review p { font-style: italic; color: var(--ink); }
         .review .stars { color: var(--gold); margin-bottom: 10px; }
         .review .author { font-weight: 600; font-size: 0.9rem; margin: 0; }
 
         /* FAQ Accordion */
-        .faq-item { background: white; border: 1px solid var(--line); border-radius: 8px; margin-bottom: 15px; overflow: hidden; }
-        .faq-question { padding: 20px; font-weight: 600; cursor: pointer; display: flex; justify-content: space-between; align-items: center; margin: 0; }
+        .faq-item { background-color: white; border: 1px solid var(--line); border-radius: 8px; margin-bottom: 15px; overflow: hidden; }
+        .faq-question { padding: 20px; font-weight: 600; cursor: pointer; display: flex; justify-content: space-between; align-items: center; margin: 0; color: var(--ink); }
         .faq-answer { padding: 0 20px; max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out, padding 0.3s ease-out; color: var(--muted); }
         .faq-item.active .faq-answer { max-height: 200px; padding: 0 20px 20px 20px; }
         .faq-item.active .faq-question { color: var(--plum); }
@@ -88,11 +90,11 @@
         /* Contact Form */
         .form-group { margin-bottom: 15px; }
         .form-group label { display: block; font-weight: 500; margin-bottom: 5px; font-size: 0.9rem; }
-        .form-group input, .form-group textarea { width: 100%; padding: 12px; border: 1px solid var(--line); border-radius: 8px; font-family: 'Inter', sans-serif; }
+        .form-group input, .form-group textarea { width: 100%; padding: 12px; border: 1px solid var(--line); border-radius: 8px; font-family: 'Inter', sans-serif; background-color: white; color: var(--ink); }
         .form-group input:focus, .form-group textarea:focus { outline: none; border-color: var(--plum); }
 
         /* Footer & Floating WA */
-        footer { background: var(--plum-dark); color: white; padding: 50px 20px; text-align: center; }
+        footer { background-color: var(--plum-dark); color: white; padding: 50px 20px; text-align: center; }
         footer a { color: white; font-weight: 500; }
         .wa-float { position: fixed; bottom: 30px; right: 30px; background: #25d366; width: 60px; height: 60px; border-radius: 50%; display: flex; justify-content: center; align-items: center; box-shadow: 0 5px 20px rgba(37, 211, 102, 0.5); z-index: 100; transition: transform 0.2s; }
         .wa-float:hover { transform: scale(1.1); }
@@ -157,8 +159,8 @@
 
         <div class="grid">
             <article class="card">
-                <!-- FIXED ANKARA IMAGE -->
-                <img src="https://images.unsplash.com/photo-1583391733958-d25e07fac04f?q=80&w=800&auto=format&fit=crop" alt="Ankara Gown">
+                <!-- FIXED ANKARA IMAGE (From Pexels, 100% reliable) -->
+                <img src="https://images.pexels.com/photos/2887766/pexels-photo-2887766.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Ankara Gown">
                 <div class="card-body">
                     <h3>Ankara Gowns</h3>
                     <p>Bold prints, tailored to your measurements for any event.</p>
@@ -176,7 +178,7 @@
             </article>
 
             <article class="card">
-                <!-- FIXED CORPORATE IMAGE (NO MORE MAKEUP) -->
+                <!-- FIXED CORPORATE IMAGE -->
                 <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop" alt="Corporate Wear">
                 <div class="card-body">
                     <h3>Corporate & Casual</h3>
@@ -254,7 +256,7 @@
 
             <!-- Form -->
             <div>
-                <div style="background: white; padding: 30px; border-radius: 12px; border: 1px solid var(--line); box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+                <div style="background-color: white; padding: 30px; border-radius: 12px; border: 1px solid var(--line); box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
                     <h2 style="font-size: 1.8rem;">Send an Enquiry</h2>
                     <p style="color: var(--muted); font-size: 0.95rem;">Fill this form and we will reply you on WhatsApp immediately.</p>
                     
