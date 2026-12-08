@@ -1,0 +1,58 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const WA = 'https://wa.me/2348032485314?text=' +
+  encodeURIComponent('Hello Princess Apparel, I would like to make an enquiry.');
+---
+
+<BaseLayout
+  title="Contact | Princess Apparel"
+  description="Contact Princess Apparel on WhatsApp: 0803 248 5314."
+>
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Get in touch</p>
+        <h1>Let's make something for you</h1>
+        <p>WhatsApp is the fastest way to reach us — we usually reply the same day.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-box">
+          <dl style="margin:0;">
+            <dt>WhatsApp / Phone</dt>
+            <dd><a href={WA} target="_blank" rel="noopener">0803 248 5314</a></dd>
+
+            <dt>Opening hours</dt>
+            <dd>Monday – Saturday: 9:00am – 6:00pm<br />Sunday: Closed</dd>
+
+            <dt>Location</dt>
+            <dd><!-- Replace with the real address -->Ikeja, Lagos, Nigeria</dd>
+
+            <dt>Orders</dt>
+            <dd>
+              Send a photo of the style you want, your measurements, and your preferred
+              collection date. We'll confirm price and timeline on WhatsApp.
+            </dd>
+          </dl>
+
+          <div style="margin-top:22px;">
+            <a class="btn btn-whatsapp" href={WA} target="_blank" rel="noopener">
+              Message us on WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <iframe
+            class="map-embed"
+            src="https://www.google.com/maps?q=Ikeja,Lagos,Nigeria&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Princess Apparel location map"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

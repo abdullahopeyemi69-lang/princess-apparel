@@ -1,0 +1,37 @@
+backend:
+  name: github
+  repo: YOUR-GITHUB-USERNAME/princess-apparel
+  branch: main
+  base_url: https://YOUR-OAUTH-WORKER.workers.dev
+  auth_endpoint: auth
+
+media_folder: "public/images"
+public_folder: "/images"
+
+site_url: https://princess-apparel.pages.dev
+
+collections:
+  - name: "services"
+    label: "Services"
+    folder: "src/content/services"
+    create: true
+    extension: "md"
+    format: "frontmatter"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Description", name: "desc", widget: "text" }
+      - { label: "Price", name: "price", widget: "string" }
+      - { label: "Photo", name: "img", widget: "image" }  
+      - { label: "Order", name: "order", widget: "number", default: 1 }
+
+  - name: "settings"
+    label: "Site Settings"
+    files:
+      - label: "Business Info"
+        name: "business"
+        file: "src/content/business.json"
+        fields:
+          - { label: "Business Name", name: "name", widget: "string" }
+          - { label: "WhatsApp Number", name: "whatsapp", widget: "string" }
+          - { label: "Opening Hours", name: "hours", widget: "text" }
+          - { label: "Location", name: "location", widget: "string" }

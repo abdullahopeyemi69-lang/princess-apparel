@@ -1,0 +1,53 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+// ⚠️ Replace prices with the real ones before you pitch the client.
+const services = [
+  { img: '/images/product-1.webp', title: 'Ankara Dresses & Gowns', desc: 'Custom Ankara styles for events, church and everyday wear.', price: 'From ₦25,000' },
+  { img: '/images/product-2.webp', title: 'Bridal & Aso-Ebi', desc: 'Wedding gowns and coordinated family outfits.', price: 'From ₦45,000' },
+  { img: '/images/product-3.webp', title: 'Corporate & Casual Wear', desc: 'Shirts, trousers, skirts and blazers that fit properly.', price: 'From ₦18,000' },
+  { img: '/images/gallery-1.webp', title: 'Alterations & Repairs', desc: 'Resizing, hemming and fixing existing garments.', price: 'From ₦5,000' },
+  { img: '/images/gallery-2.webp', title: 'Children\'s Outfits', desc: 'Matching styles for kids, made to measure.', price: 'From ₦12,000' },
+  { img: '/images/gallery-3.webp', title: 'Fabric Sourcing', desc: 'We help you choose and source the right fabric.', price: 'On request' },
+];
+---
+
+<BaseLayout
+  title="Services & Prices | Princess Apparel"
+  description="Ankara dresses, bridal wear, corporate outfits and alterations. Custom tailoring in Nigeria."
+>
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Services</p>
+        <h1>What we sew</h1>
+        <p>Prices are a starting guide — the final cost depends on fabric, style and detailing.</p>
+      </div>
+
+      <div class="grid">
+        {services.map((s) => (
+          <article class="card">
+            <img src={s.img} alt={s.title} width="800" height="800" loading="lazy" />
+            <div class="card-body">
+              <h3>{s.title}</h3>
+              <p>{s.desc}</p>
+              <p class="price" style="margin-top:.7em;">{s.price}</p>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#fff; border-top:1px solid var(--line);">
+    <div class="wrap" style="text-align:center;">
+      <h2>Not sure what you need?</h2>
+      <p style="color:var(--muted); max-width:44ch; margin:0 auto 1.6em;">
+        Send us a photo of the style you have in mind and we'll tell you what it costs.
+      </p>
+      <a class="btn btn-whatsapp" href="https://wa.me/2348032485314" target="_blank" rel="noopener">
+        Send a photo on WhatsApp
+      </a>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,40 @@
+backend:
+  name: git-gateway
+  branch: main
+
+# This is where images will be saved
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  # 1. Services Collection
+  - name: "services"
+    label: "Services (Cards)"
+    folder: "_data/services"
+    create: true
+    fields:
+      - { label: "Service Name", name: "title", widget: "string" }
+      - { label: "Description", name: "desc", widget: "text" }
+      - { label: "Price", name: "price", widget: "string" }
+      - { label: "Image", name: "image", widget: "image" }
+
+  # 2. FAQ Collection
+  - name: "faq"
+    label: "FAQ Questions"
+    folder: "_data/faq"
+    create: true
+    fields:
+      - { label: "Question", name: "question", widget: "string" }
+      - { label: "Answer", name: "answer", widget: "text" }
+
+  # 3. General Settings
+  - name: "settings"
+    label: "Site Settings"
+    files:
+      - label: "Contact Info"
+        name: "contact"
+        file: "_data/contact.json"
+        fields:
+          - { label: "WhatsApp Number", name: "whatsapp", widget: "string", hint: "Include country code, no + sign. e.g. 2348032485314" }
+          - { label: "Opening Hours", name: "hours", widget: "text" }
+          - { label: "Location", name: "location", widget: "string" }

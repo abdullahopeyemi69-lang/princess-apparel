@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Princess Apparel | Custom Tailoring</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --ink: #1d1a18;
+            --cream: #faf6f1;
+            --plum: #6b2d4f;
+            --plum-dark: #4a1e36;
+            --gold: #c9a227;
+            --muted: #6f6560;
+            --line: #e6ddd4;
+        }
+
+        * { box-sizing: border-box; }
+        body { margin: 0; font-family: 'Inter', sans-serif; background: var(--cream); color: var(--ink); line-height: 1.65; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; margin: 0 0 10px; font-weight: 600; }
+        h1 { font-size: 3rem; line-height: 1.1; }
+        h2 { font-size: 2.2rem; }
+        p { margin: 0 0 15px; }
+        a { text-decoration: none; }
+
+        /* --- Header & Mobile Menu --- */
+        header { position: sticky; top: 0; background: rgba(250, 246, 241, 0.95); border-bottom: 1px solid var(--line); padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; z-index: 50; }
+        .brand { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 600; color: var(--ink); }
+        .mobile-menu-btn { display: none; font-size: 1.5rem; cursor: pointer; background: none; border: none; }
+        nav { display: flex; gap: 20px; }
+        nav a { color: var(--ink); font-weight: 500; font-size: 0.95rem; }
+        nav a:hover { color: var(--plum); }
+
+        /* --- Hero Section --- */
+        .hero { background: linear-gradient(rgba(29, 26, 24, 0.6), rgba(29, 26, 24, 0.7)), url('https://images.unsplash.com/photo-1596484552834-6a58f850e0a1?q=80&w=1600&auto=format&fit=crop') center/cover; color: white; padding: 120px 20px; text-align: center; }
+        .hero p { max-width: 600px; margin: 0 auto 30px; font-size: 1.1rem; color: #f1e9e4; }
+        .hero h1 { color: white; max-width: 700px; margin: 0 auto 20px; }
+
+        /* --- Buttons --- */
+        .btn { display: inline-block; padding: 14px 30px; border-radius: 30px; font-weight: 600; font-size: 1rem; transition: transform 0.2s; border: none; cursor: pointer; }
+        .btn:hover { transform: translateY(-2px); }
+        .btn-wa { background: #25d366; color: #0b3d20; box-shadow: 0 8px 20px rgba(37, 211, 102, 0.3); }
+        .btn-outline { background: transparent; color: white; border: 2px solid white; margin-left: 10px; }
+        .btn-plum { background: var(--plum); color: white; }
+        .btn-full { width: 100%; padding: 15px; font-size: 1.1rem; border-radius: 8px; }
+
+        /* --- Layout & Sections --- */
+        .section { padding: 80px 20px; max-width: 1100px; margin: 0 auto; }
+        .section-head { text-align: center; margin-bottom: 50px; }
+        .section-head p { color: var(--muted); font-size: 1.1rem; }
+        .eyebrow { text-transform: uppercase; letter-spacing: 2px; font-size: 0.8rem; font-weight: 600; color: var(--gold); margin-bottom: 10px; }
+        .bg-white { background: white; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+
+        /* --- About Section --- */
+        .split { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+        .split img { width: 100%; height: 400px; object-fit: cover; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+
+        /* --- Cards (Services) --- */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .card { background: white; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; transition: box-shadow 0.3s; }
+        .card:hover { box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
+        .card img { width: 100%; height: 300px; object-fit: cover; }
+        .card-body { padding: 25px; }
+        .card h3 { font-size: 1.3rem; margin-bottom: 5px; }
+        .card p { color: var(--muted); font-size: 0.95rem; }
+        .price { color: var(--plum); font-weight: 600; margin-top: 15px; display: block; }
+
+        /* --- Gallery --- */
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; }
+        .gallery-grid img { width: 100%; height: 250px; object-fit: cover; border-radius: 8px; transition: transform 0.3s; cursor: pointer; }
+        .gallery-grid img:hover { transform: scale(1.05); box-shadow: 0 10px 20px rgba(0,0,0,0.15); }
+
+        /* --- Testimonials --- */
+        .testimonial-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .review { background: var(--cream); border-left: 4px solid var(--gold); padding: 25px; border-radius: 0 8px 8px 0; }
+        .review p { font-style: italic; color: var(--ink); }
+        .review .stars { color: var(--gold); margin-bottom: 10px; }
+        .review .author { font-weight: 600; font-size: 0.9rem; margin: 0; }
+
+        /* --- FAQ Accordion --- */
+        .faq-item { background: white; border: 1px solid var(--line); border-radius: 8px; margin-bottom: 15px; overflow: hidden; }
+        .faq-question { padding: 20px; font-weight: 600; cursor: pointer; display: flex; justify-content: space-between; align-items: center; margin: 0; }
+        .faq-answer { padding: 0 20px; max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out, padding 0.3s ease-out; color: var(--muted); }
+        .faq-item.active .faq-answer { max-height: 200px; padding: 0 20px 20px 20px; }
+        .faq-item.active .faq-question { color: var(--plum); }
+
+        /* --- Contact Form --- */
+        .form-group { margin-bottom: 15px; }
+        .form-group label { display: block; font-weight: 500; margin-bottom: 5px; font-size: 0.9rem; }
+        .form-group input, .form-group textarea { width: 100%; padding: 12px; border: 1px solid var(--line); border-radius: 8px; font-family: 'Inter', sans-serif; }
+        .form-group input:focus, .form-group textarea:focus { outline: none; border-color: var(--plum); }
+
+        /* --- Footer & Floating WA --- */
+        footer { background: var(--plum-dark); color: white; padding: 50px 20px; text-align: center; }
+        footer a { color: white; font-weight: 500; }
+        .wa-float { position: fixed; bottom: 30px; right: 30px; background: #25d366; width: 60px; height: 60px; border-radius: 50%; display: flex; justify-content: center; align-items: center; box-shadow: 0 5px 20px rgba(37, 211, 102, 0.5); z-index: 100; transition: transform 0.2s; }
+        .wa-float:hover { transform: scale(1.1); }
+        .wa-float svg { width: 35px; height: 35px; fill: white; }
+
+        /* --- Mobile Adjustments --- */
+        @media (max-width: 768px) {
+            h1 { font-size: 2.2rem; }
+            .btn-outline { margin: 10px 0 0 0; display: block; }
+            .split { grid-template-columns: 1fr; }
+            .mobile-menu-btn { display: block; }
+            nav { display: none; flex-direction: column; position: absolute; top: 65px; left: 0; right: 0; background: white; padding: 20px; border-bottom: 1px solid var(--line); box-shadow: 0 5px 10px rgba(0,0,0,0.1); }
+            nav.active { display: flex; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="brand">Princess Apparel</div>
+        <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+        <nav id="nav-menu">
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <p class="eyebrow">Custom Tailoring</p>
+        <h1>Clothes made to fit you perfectly</h1>
+        <p>Ankara styles, bridal wear and everyday outfits — hand-sewn to your exact measurements. Send us a message and let's design something beautiful.</p>
+        <div>
+            <a href="https://wa.me/2348032485314?text=Hello%20Princess%20Apparel,%20I%20saw%20your%20website%20and%20I%20would%20like%20to%20place%20an%20order." class="btn btn-wa" target="_blank">Message us on WhatsApp</a>
+            <a href="#gallery" class="btn btn-outline">See our work</a>
+        </div>
+    </section>
+
+    <!-- NEW: About Section -->
+    <section id="about" class="section">
+        <div class="split">
+            <div>
+                <p class="eyebrow">Our Story</p>
+                <h2>Sewing with care, one outfit at a time</h2>
+                <p>Princess Apparel started with a simple belief: everyone deserves clothes that fit them properly. What began as a small sewing table has grown into a tailoring business serving brides, families and professionals.</p>
+                <p>Every outfit is measured, cut and finished by hand. We take time with the details — the seams, the lining, the way a dress falls — because that's what makes a garment feel like yours.</p>
+                <a href="#contact" class="btn btn-plum" style="margin-top: 10px;">Talk to us</a>
+            </div>
+            <img src="https://images.unsplash.com/photo-1558670967-49b09f7c2f09?q=80&w=800&auto=format&fit=crop" alt="Tailor at work">
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section bg-white">
+        <div class="section-head">
+            <p class="eyebrow">What we make</p>
+            <h2>Styles for every occasion</h2>
+            <p>Every piece is cut and sewn by hand, so it fits you — not a size chart.</p>
+        </div>
+
+        <div class="grid">
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1590735210330-802d0d9e5a04?q=80&w=800&auto=format&fit=crop" alt="Ankara Gown">
+                <div class="card-body">
+                    <h3>Ankara Gowns</h3>
+                    <p>Bold prints, tailored to your measurements for any event.</p>
+                    <span class="price">From ₦25,000</span>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1594552072238-b8a33785b261?q=80&w=800&auto=format&fit=crop" alt="Bridal Wear">
+                <div class="card-body">
+                    <h3>Bridal & Aso-Ebi</h3>
+                    <p>Coordinated outfits for the whole family, made with love.</p>
+                    <span class="price">From ₦45,000</span>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=800&auto=format&fit=crop" alt="Corporate Wear">
+                <div class="card-body">
+                    <h3>Corporate & Casual</h3>
+                    <p>Smart everyday wear that fits perfectly and lasts long.</p>
+                    <span class="price">From ₦18,000</span>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- NEW: Gallery Section -->
+    <section id="gallery" class="section">
+        <div class="section-head">
+            <p class="eyebrow">Portfolio</p>
+            <h2>Our Recent Work</h2>
+            <p>Real outfits made for real people. Message us if you'd like something similar.</p>
+        </div>
+        <div class="gallery-grid">
+            <img src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?q=80&w=400&auto=format&fit=crop" alt="Dress 1">
+            <img src="https://images.unsplash.com/photo-1583391733958-d25e07fac04f?q=80&w=400&auto=format&fit=crop" alt="Dress 2">
+            <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?q=80&w=400&auto=format&fit=crop" alt="Dress 3">
+            <img src="https://images.unsplash.com/photo-1539008835657-9e8e9680c956?q=80&w=400&auto=format&fit=crop" alt="Dress 4">
+        </div>
+    </section>
+
+    <!-- NEW: Testimonials -->
+    <section id="reviews" class="section bg-white">
+        <div class="section-head">
+            <p class="eyebrow">Testimonials</p>
+            <h2>What our clients say</h2>
+        </div>
+        <div class="testimonial-grid">
+            <div class="review">
+                <div class="stars">★★★★★</div>
+                <p>"My wedding dress was perfect! The fit was exactly what I wanted and the finishing was so neat. I will definitely be coming back."</p>
+                <p class="author">- Chioma A.</p>
+            </div>
+            <div class="review">
+                <div class="stars">★★★★★</div>
+                <p>"I ordered Aso-ebi for my family and everyone looked amazing. She delivered on time and the communication was great."</p>
+                <p class="author">- Mrs. Adebayo</p>
+            </div>
+            <div class="review">
+                <div class="stars">★★★★★</div>
+                <p>"Very professional. I just sent my measurements and the style I wanted on WhatsApp, and the dress fit perfectly."</p>
+                <p class="author">- Blessing O.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW: FAQ & Contact Form -->
+    <section id="contact" class="section">
+        <div class="split">
+            
+            <!-- FAQ -->
+            <div>
+                <p class="eyebrow">Got Questions?</p>
+                <h2>Frequently Asked Questions</h2>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">How long does it take to sew an outfit? <span>+</span></div>
+                    <div class="faq-answer"><p>Depending on the style, a standard outfit takes 5–7 days. Bridal wear can take 2–3 weeks. We also offer express delivery if you have an urgent event.</p></div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">Can I send my measurements online? <span>+</span></div>
+                    <div class="faq-answer"><p>Yes! We can send you a simple measurement guide. However, for bridal wear, we strongly recommend coming in person for a fitting.</p></div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">Do you deliver outside Lagos? <span>+</span></div>
+                    <div class="faq-answer"><p>Yes, we can deliver nationwide using reliable courier services. Delivery fees depend on your location.</p></div>
+                </div>
+            </div>
+
+            <!-- Form -->
+            <div>
+                <div style="background: white; padding: 30px; border-radius: 12px; border: 1px solid var(--line); box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+                    <h2 style="font-size: 1.8rem;">Send an Enquiry</h2>
+                    <p style="color: var(--muted); font-size: 0.95rem;">Fill this form and we will reply you on WhatsApp immediately.</p>
+                    
+                    <form id="waForm" onsubmit="sendToWhatsApp(event)">
+                        <div class="form-group">
+                            <label>Your Name</label>
+                            <input type="text" id="name" required placeholder="e.g. Jane Doe">
+                        </div>
+                        <div class="form-group">
+                            <label>What do you need? (Style)</label>
+                            <input type="text" id="style" required placeholder="e.g. Ankara gown, Bridal, Alteration">
+                        </div>
+                        <div class="form-group">
+                            <label>Extra Details (Optional)</label>
+                            <textarea id="details" rows="3" placeholder="Tell us about your event date or fabric..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-wa btn-full">Send on WhatsApp</button>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <h3 style="font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 10px;">Princess Apparel</h3>
+        <p style="margin-bottom: 20px; color: #d6c5cd;">Custom tailoring & ready-to-wear. Made to measure, made with love.</p>
+        <p><a href="https://wa.me/2348032485314" target="_blank">WhatsApp: 0803 248 5314</a></p>
+        <p style="font-size: 0.8rem; color: #bda9b4; margin-top: 30px;">© 2026 Princess Apparel. All rights reserved.</p>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a class="wa-float" href="https://wa.me/2348032485314" target="_blank" aria-label="Chat on WhatsApp">
+        <svg viewBox="0 0 24 24">
+            <path d="M17.5 14.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2s-.8 1-1 1.2c-.2.2-.4.3-.7.1-.3-.2-1.2-.5-2.3-1.5-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5s-.7-1.7-1-2.3c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/>
+            <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/>
+        </svg>
+    </a>
+
+    <!-- JavaScript for Interactivity -->
+    <script>
+        // 1. Mobile Menu Toggle
+        function toggleMenu() {
+            document.getElementById('nav-menu').classList.toggle('active');
+        }
+
+        // 2. FAQ Accordion
+        function toggleFaq(element) {
+            const item = element.parentElement;
+            const isActive = item.classList.contains('active');
+            
+            // Close all others
+            document.querySelectorAll('.faq-item').forEach(el => el.classList.remove('active'));
+            
+            // Toggle current
+            if (!isActive) {
+                item.classList.add('active');
+            }
+        }
+
+        // 3. WhatsApp Form Submission
+        function sendToWhatsApp(event) {
+            event.preventDefault(); // Stop page from reloading
+            
+            const name = document.getElementById('name').value;
+            const style = document.getElementById('style').value;
+            const details = document.getElementById('details').value;
+            const phone = "2348032485314"; // Client's number
+
+            // Build the message
+            let message = `Hello Princess Apparel!%0A%0AMy name is *${name}*.%0A%0AI am interested in: *${style}*.`;
+            
+            if (details !== "") {
+                message += `%0A%0AExtra Details: ${details}`;
+            }
+
+            // Open WhatsApp
+            window.open(`https://wa.me/${phone}?text=${message}`, '_blank');
+        }
+    </script>
+</body>
+</html>

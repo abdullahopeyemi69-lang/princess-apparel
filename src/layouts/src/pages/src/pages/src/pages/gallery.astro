@@ -1,0 +1,41 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const photos = [
+  { src: '/images/gallery-1.webp', alt: 'Ankara dress by Princess Apparel' },
+  { src: '/images/gallery-2.webp', alt: 'Bridal outfit by Princess Apparel' },
+  { src: '/images/gallery-3.webp', alt: 'Aso-ebi family outfits by Princess Apparel' },
+  { src: '/images/gallery-4.webp', alt: 'Corporate wear by Princess Apparel' },
+  { src: '/images/gallery-5.webp', alt: 'Children\'s outfit by Princess Apparel' },
+  { src: '/images/gallery-6.webp', alt: 'Alteration work by Princess Apparel' },
+  { src: '/images/gallery-7.webp', alt: 'Fabric detail by Princess Apparel' },
+  { src: '/images/gallery-8.webp', alt: 'Finished gown by Princess Apparel' },
+];
+---
+
+<BaseLayout
+  title="Gallery | Princess Apparel"
+  description="Photos of Ankara dresses, bridal wear and custom outfits made by Princess Apparel."
+>
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Our work</p>
+        <h1>Gallery</h1>
+        <p>Real outfits made for real people. Message us if you'd like something similar.</p>
+      </div>
+
+      <div class="gallery-grid">
+        {photos.map((p) => (
+          <img src={p.src} alt={p.alt} width="1200" height="1200" loading="lazy" />
+        ))}
+      </div>
+
+      <div style="text-align:center; margin-top:44px;">
+        <a class="btn btn-plum" href="https://wa.me/2348032485314" target="_blank" rel="noopener">
+          Order a similar style
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

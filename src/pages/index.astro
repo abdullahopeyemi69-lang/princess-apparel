@@ -1,0 +1,85 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const WA = 'https://wa.me/2348032485314?text=' +
+  encodeURIComponent('Hello Princess Apparel, I would like to place an order.');
+
+const featured = [
+  { img: '/images/product-1.webp', title: 'Ankara Gowns', desc: 'Bold prints, tailored to your measurements.', price: 'From ₦25,000' },
+  { img: '/images/product-2.webp', title: 'Bridal & Aso-Ebi', desc: 'Coordinated outfits for the whole family.', price: 'From ₦45,000' },
+  { img: '/images/product-3.webp', title: 'Corporate & Casual', desc: 'Smart everyday wear that fits perfectly.', price: 'From ₦18,000' },
+];
+---
+
+<BaseLayout title="Princess Apparel | Custom Tailoring & Ankara Styles">
+  <section class="hero">
+    <div>
+      <p class="eyebrow">Custom Tailoring</p>
+      <h1>Clothes made to fit you perfectly</h1>
+      <p>
+        Ankara styles, bridal wear and everyday outfits — hand-sewn to your exact measurements.
+        Send us a message and let's design something beautiful.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-whatsapp" href={WA} target="_blank" rel="noopener">
+          Message us on WhatsApp
+        </a>
+        <a class="btn btn-outline" href="/gallery/">See our work</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">What we make</p>
+        <h2>Styles for every occasion</h2>
+        <p>Every piece is cut and sewn by hand, so it fits you — not a size chart.</p>
+      </div>
+
+      <div class="grid">
+        {featured.map((item) => (
+          <article class="card">
+            <img src={item.img} alt={item.title} width="800" height="800" loading="lazy" />
+            <div class="card-body">
+              <h3>{item.title}</h3>
+              <p>{item.desc}</p>
+              <p class="price" style="margin-top:.7em;">{item.price}</p>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#fff; border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
+    <div class="wrap" style="text-align:center;">
+      <p class="eyebrow">How it works</p>
+      <h2>Three simple steps</h2>
+      <div class="grid" style="margin-top:34px; text-align:left;">
+        <div class="card-body">
+          <h3>1. Send your idea</h3>
+          <p>Message us on WhatsApp with a photo of the style you like.</p>
+        </div>
+        <div class="card-body">
+          <h3>2. Get measured</h3>
+          <p>Visit the shop, or send your measurements — we'll guide you.</p>
+        </div>
+        <div class="card-body">
+          <h3>3. Collect your outfit</h3>
+          <p>We sew, you try it on, and we adjust until it's perfect.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap" style="text-align:center;">
+      <h2>Ready to order?</h2>
+      <p style="color:var(--muted); max-width:44ch; margin:0 auto 1.6em;">
+        Send us a message with your style, fabric and measurements. We'll reply with a price and timeline.
+      </p>
+      <a class="btn btn-plum" href={WA} target="_blank" rel="noopener">Start your order on WhatsApp</a>
+    </div>
+  </section>
+</BaseLayout>
