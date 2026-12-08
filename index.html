@@ -1,9 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" style="background-color: #faf6f1 !important; color-scheme: light only;">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="color-scheme" content="light only">
     <title>Princess Apparel | Custom Tailoring</title>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <style>
@@ -15,11 +14,17 @@
             --gold: #c9a227;
             --muted: #6f6560;
             --line: #e6ddd4;
-            color-scheme: light;
         }
 
         * { box-sizing: border-box; }
-        body { margin: 0; font-family: 'Inter', sans-serif; background-color: var(--cream) !important; color: var(--ink) !important; line-height: 1.65; }
+        body { 
+            margin: 0; 
+            font-family: 'Inter', sans-serif; 
+            background-color: #faf6f1 !important; 
+            color: #1d1a18 !important; 
+            line-height: 1.65; 
+        }
+        
         h1, h2, h3 { font-family: 'Playfair Display', serif; margin: 0 0 10px; font-weight: 600; color: var(--ink); }
         h1 { font-size: 3rem; line-height: 1.1; }
         h2 { font-size: 2.2rem; }
@@ -35,7 +40,7 @@
         nav a:hover { color: var(--plum); }
 
         /* Hero Section */
-        .hero { background: linear-gradient(rgba(29, 26, 24, 0.6), rgba(29, 26, 24, 0.7)), url('https://images.unsplash.com/photo-1596484552834-6a58f850e0a1?q=80&w=1600&auto=format&fit=crop') center/cover; color: white; padding: 120px 20px; text-align: center; }
+        .hero { background: linear-gradient(rgba(29, 26, 24, 0.6), rgba(29, 26, 24, 0.7)), url('https://images.pexels.com/photos/2887766/pexels-photo-2887766.jpeg?auto=compress&cs=tinysrgb&w=1600') center/cover; color: white; padding: 120px 20px; text-align: center; }
         .hero p { max-width: 600px; margin: 0 auto 30px; font-size: 1.1rem; color: #f1e9e4; }
         .hero h1 { color: white; max-width: 700px; margin: 0 auto 20px; }
 
@@ -48,7 +53,7 @@
         .btn-full { width: 100%; padding: 15px; font-size: 1.1rem; border-radius: 8px; }
 
         /* Layout & Sections */
-        .section { padding: 80px 20px; max-width: 1100px; margin: 0 auto; background-color: var(--cream); }
+        .section { padding: 80px 20px; max-width: 1100px; margin: 0 auto; background-color: #faf6f1; }
         .section-head { text-align: center; margin-bottom: 50px; }
         .section-head p { color: var(--muted); font-size: 1.1rem; }
         .eyebrow { text-transform: uppercase; letter-spacing: 2px; font-size: 0.8rem; font-weight: 600; color: var(--gold); margin-bottom: 10px; }
@@ -60,11 +65,11 @@
 
         /* Cards (Services) */
         .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
-        .card { background-color: white; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; transition: box-shadow 0.3s; }
+        .card { background-color: white !important; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; transition: box-shadow 0.3s; }
         .card:hover { box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
         .card img { width: 100%; height: 300px; object-fit: cover; }
         .card-body { padding: 25px; }
-        .card h3 { font-size: 1.3rem; margin-bottom: 5px; }
+        .card h3 { font-size: 1.3rem; margin-bottom: 5px; color: var(--ink); }
         .card p { color: var(--muted); font-size: 0.95rem; }
         .price { color: var(--plum); font-weight: 600; margin-top: 15px; display: block; }
 
@@ -75,13 +80,13 @@
 
         /* Testimonials */
         .testimonial-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
-        .review { background-color: var(--cream); border-left: 4px solid var(--gold); padding: 25px; border-radius: 0 8px 8px 0; }
+        .review { background-color: #faf6f1 !important; border-left: 4px solid var(--gold); padding: 25px; border-radius: 0 8px 8px 0; }
         .review p { font-style: italic; color: var(--ink); }
         .review .stars { color: var(--gold); margin-bottom: 10px; }
         .review .author { font-weight: 600; font-size: 0.9rem; margin: 0; }
 
         /* FAQ Accordion */
-        .faq-item { background-color: white; border: 1px solid var(--line); border-radius: 8px; margin-bottom: 15px; overflow: hidden; }
+        .faq-item { background-color: white !important; border: 1px solid var(--line); border-radius: 8px; margin-bottom: 15px; overflow: hidden; }
         .faq-question { padding: 20px; font-weight: 600; cursor: pointer; display: flex; justify-content: space-between; align-items: center; margin: 0; color: var(--ink); }
         .faq-answer { padding: 0 20px; max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out, padding 0.3s ease-out; color: var(--muted); }
         .faq-item.active .faq-answer { max-height: 200px; padding: 0 20px 20px 20px; }
@@ -89,8 +94,8 @@
 
         /* Contact Form */
         .form-group { margin-bottom: 15px; }
-        .form-group label { display: block; font-weight: 500; margin-bottom: 5px; font-size: 0.9rem; }
-        .form-group input, .form-group textarea { width: 100%; padding: 12px; border: 1px solid var(--line); border-radius: 8px; font-family: 'Inter', sans-serif; background-color: white; color: var(--ink); }
+        .form-group label { display: block; font-weight: 500; margin-bottom: 5px; font-size: 0.9rem; color: var(--ink); }
+        .form-group input, .form-group textarea { width: 100%; padding: 12px; border: 1px solid var(--line); border-radius: 8px; font-family: 'Inter', sans-serif; background-color: white !important; color: var(--ink) !important; }
         .form-group input:focus, .form-group textarea:focus { outline: none; border-color: var(--plum); }
 
         /* Footer & Floating WA */
@@ -145,7 +150,7 @@
                 <p>Every outfit is measured, cut and finished by hand. We take time with the details — the seams, the lining, the way a dress falls — because that's what makes a garment feel like yours.</p>
                 <a href="#contact" class="btn btn-plum" style="margin-top: 10px;">Talk to us</a>
             </div>
-            <img src="https://images.unsplash.com/photo-1558670967-49b09f7c2f09?q=80&w=800&auto=format&fit=crop" alt="Tailor at work">
+            <img src="https://images.pexels.com/photos/4620889/pexels-photo-4620889.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Tailor at work">
         </div>
     </section>
 
@@ -159,8 +164,8 @@
 
         <div class="grid">
             <article class="card">
-                <!-- ANKARA IMAGE -->
-                <img src="https://images.unsplash.com/photo-1583391733958-d25e07fac04f?q=80&w=800&auto=format&fit=crop" alt="Ankara Gown">
+                <!-- ANKARA -->
+                <img src="https://images.pexels.com/photos/2887766/pexels-photo-2887766.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Ankara Gown">
                 <div class="card-body">
                     <h3>Ankara Gowns</h3>
                     <p>Bold prints, tailored to your measurements for any event.</p>
@@ -169,8 +174,8 @@
             </article>
 
             <article class="card">
-                <!-- BRIDAL / ASO-EBI IMAGE -->
-                <img src="https://images.unsplash.com/photo-1589156280159-27698a70f29e?q=80&w=800&auto=format&fit=crop" alt="Bridal & Aso-Ebi">
+                <!-- ASO-EBI / BRIDAL -->
+                <img src="https://images.pexels.com/photos/10309560/pexels-photo-10309560.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Bridal & Aso-Ebi">
                 <div class="card-body">
                     <h3>Bridal & Aso-Ebi</h3>
                     <p>Coordinated outfits for the whole family, made with love.</p>
@@ -179,8 +184,8 @@
             </article>
 
             <article class="card">
-                <!-- AGBADA / KAFTAN IMAGE -->
-                <img src="https://images.unsplash.com/photo-1603503775135-4a09ba7e48f2?q=80&w=800&auto=format&fit=crop" alt="Agbada and Kaftans">
+                <!-- AGBADA / KAFTAN -->
+                <img src="https://images.pexels.com/photos/15444712/pexels-photo-15444712.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Agbada and Kaftans">
                 <div class="card-body">
                     <h3>Agbada & Kaftans</h3>
                     <p>Classic men's traditional wear tailored for a perfect fit.</p>
@@ -198,11 +203,10 @@
             <p>Real outfits made for real people. Message us if you'd like something similar.</p>
         </div>
         <div class="gallery-grid">
-            <!-- TRADITIONAL FASHION IMAGES -->
-            <img src="https://images.unsplash.com/photo-1590735210330-802d0d9e5a04?q=80&w=400&auto=format&fit=crop" alt="Ankara Style">
-            <img src="https://images.pexels.com/photos/2887766/pexels-photo-2887766.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Ankara Gown">
-            <img src="https://images.unsplash.com/photo-1603503775135-4a09ba7e48f2?q=80&w=400&auto=format&fit=crop" alt="Kaftan">
-            <img src="https://images.unsplash.com/photo-1583391733958-d25e07fac04f?q=80&w=400&auto=format&fit=crop" alt="African Print Dress">
+            <img src="https://images.pexels.com/photos/2887766/pexels-photo-2887766.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Ankara Style">
+            <img src="https://images.pexels.com/photos/10309560/pexels-photo-10309560.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Aso-Ebi">
+            <img src="https://images.pexels.com/photos/15444712/pexels-photo-15444712.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Agbada">
+            <img src="https://images.pexels.com/photos/14043406/pexels-photo-14043406.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Traditional Wear">
         </div>
     </section>
 
@@ -258,8 +262,8 @@
 
             <!-- Form -->
             <div>
-                <div style="background-color: white; padding: 30px; border-radius: 12px; border: 1px solid var(--line); box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
-                    <h2 style="font-size: 1.8rem;">Send an Enquiry</h2>
+                <div style="background-color: white !important; padding: 30px; border-radius: 12px; border: 1px solid var(--line); box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+                    <h2 style="font-size: 1.8rem; color: var(--ink);">Send an Enquiry</h2>
                     <p style="color: var(--muted); font-size: 0.95rem;">Fill this form and we will reply you on WhatsApp immediately.</p>
                     
                     <form id="waForm" onsubmit="sendToWhatsApp(event)">
@@ -284,7 +288,7 @@
     </section>
 
     <footer>
-        <h3 style="font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 10px;">Princess Apparel</h3>
+        <h3 style="font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 10px; color: white;">Princess Apparel</h3>
         <p style="margin-bottom: 20px; color: #d6c5cd;">Custom tailoring & ready-to-wear. Made to measure, made with love.</p>
         <p><a href="https://wa.me/2348032485314" target="_blank">WhatsApp: 0803 248 5314</a></p>
         <p style="font-size: 0.8rem; color: #bda9b4; margin-top: 30px;">© 2026 Princess Apparel. All rights reserved.</p>
