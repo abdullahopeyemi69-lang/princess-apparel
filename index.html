@@ -24,7 +24,7 @@
         p { margin: 0 0 15px; }
         a { text-decoration: none; }
 
-        /* --- Header & Mobile Menu --- */
+        /* Header & Mobile Menu */
         header { position: sticky; top: 0; background: rgba(250, 246, 241, 0.95); border-bottom: 1px solid var(--line); padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; z-index: 50; }
         .brand { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 600; color: var(--ink); }
         .mobile-menu-btn { display: none; font-size: 1.5rem; cursor: pointer; background: none; border: none; }
@@ -32,12 +32,12 @@
         nav a { color: var(--ink); font-weight: 500; font-size: 0.95rem; }
         nav a:hover { color: var(--plum); }
 
-        /* --- Hero Section --- */
+        /* Hero Section */
         .hero { background: linear-gradient(rgba(29, 26, 24, 0.6), rgba(29, 26, 24, 0.7)), url('https://images.unsplash.com/photo-1596484552834-6a58f850e0a1?q=80&w=1600&auto=format&fit=crop') center/cover; color: white; padding: 120px 20px; text-align: center; }
         .hero p { max-width: 600px; margin: 0 auto 30px; font-size: 1.1rem; color: #f1e9e4; }
         .hero h1 { color: white; max-width: 700px; margin: 0 auto 20px; }
 
-        /* --- Buttons --- */
+        /* Buttons */
         .btn { display: inline-block; padding: 14px 30px; border-radius: 30px; font-weight: 600; font-size: 1rem; transition: transform 0.2s; border: none; cursor: pointer; }
         .btn:hover { transform: translateY(-2px); }
         .btn-wa { background: #25d366; color: #0b3d20; box-shadow: 0 8px 20px rgba(37, 211, 102, 0.3); }
@@ -45,18 +45,18 @@
         .btn-plum { background: var(--plum); color: white; }
         .btn-full { width: 100%; padding: 15px; font-size: 1.1rem; border-radius: 8px; }
 
-        /* --- Layout & Sections --- */
+        /* Layout & Sections */
         .section { padding: 80px 20px; max-width: 1100px; margin: 0 auto; }
         .section-head { text-align: center; margin-bottom: 50px; }
         .section-head p { color: var(--muted); font-size: 1.1rem; }
         .eyebrow { text-transform: uppercase; letter-spacing: 2px; font-size: 0.8rem; font-weight: 600; color: var(--gold); margin-bottom: 10px; }
         .bg-white { background: white; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 
-        /* --- About Section --- */
+        /* About Section */
         .split { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
         .split img { width: 100%; height: 400px; object-fit: cover; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
 
-        /* --- Cards (Services) --- */
+        /* Cards (Services) */
         .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
         .card { background: white; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; transition: box-shadow 0.3s; }
         .card:hover { box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
@@ -66,39 +66,39 @@
         .card p { color: var(--muted); font-size: 0.95rem; }
         .price { color: var(--plum); font-weight: 600; margin-top: 15px; display: block; }
 
-        /* --- Gallery --- */
+        /* Gallery */
         .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; }
         .gallery-grid img { width: 100%; height: 250px; object-fit: cover; border-radius: 8px; transition: transform 0.3s; cursor: pointer; }
         .gallery-grid img:hover { transform: scale(1.05); box-shadow: 0 10px 20px rgba(0,0,0,0.15); }
 
-        /* --- Testimonials --- */
+        /* Testimonials */
         .testimonial-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
         .review { background: var(--cream); border-left: 4px solid var(--gold); padding: 25px; border-radius: 0 8px 8px 0; }
         .review p { font-style: italic; color: var(--ink); }
         .review .stars { color: var(--gold); margin-bottom: 10px; }
         .review .author { font-weight: 600; font-size: 0.9rem; margin: 0; }
 
-        /* --- FAQ Accordion --- */
+        /* FAQ Accordion */
         .faq-item { background: white; border: 1px solid var(--line); border-radius: 8px; margin-bottom: 15px; overflow: hidden; }
         .faq-question { padding: 20px; font-weight: 600; cursor: pointer; display: flex; justify-content: space-between; align-items: center; margin: 0; }
         .faq-answer { padding: 0 20px; max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out, padding 0.3s ease-out; color: var(--muted); }
         .faq-item.active .faq-answer { max-height: 200px; padding: 0 20px 20px 20px; }
         .faq-item.active .faq-question { color: var(--plum); }
 
-        /* --- Contact Form --- */
+        /* Contact Form */
         .form-group { margin-bottom: 15px; }
         .form-group label { display: block; font-weight: 500; margin-bottom: 5px; font-size: 0.9rem; }
         .form-group input, .form-group textarea { width: 100%; padding: 12px; border: 1px solid var(--line); border-radius: 8px; font-family: 'Inter', sans-serif; }
         .form-group input:focus, .form-group textarea:focus { outline: none; border-color: var(--plum); }
 
-        /* --- Footer & Floating WA --- */
+        /* Footer & Floating WA */
         footer { background: var(--plum-dark); color: white; padding: 50px 20px; text-align: center; }
         footer a { color: white; font-weight: 500; }
         .wa-float { position: fixed; bottom: 30px; right: 30px; background: #25d366; width: 60px; height: 60px; border-radius: 50%; display: flex; justify-content: center; align-items: center; box-shadow: 0 5px 20px rgba(37, 211, 102, 0.5); z-index: 100; transition: transform 0.2s; }
         .wa-float:hover { transform: scale(1.1); }
         .wa-float svg { width: 35px; height: 35px; fill: white; }
 
-        /* --- Mobile Adjustments --- */
+        /* Mobile Adjustments */
         @media (max-width: 768px) {
             h1 { font-size: 2.2rem; }
             .btn-outline { margin: 10px 0 0 0; display: block; }
@@ -133,7 +133,7 @@
         </div>
     </section>
 
-    <!-- NEW: About Section -->
+    <!-- About Section -->
     <section id="about" class="section">
         <div class="split">
             <div>
@@ -185,7 +185,7 @@
         </div>
     </section>
 
-    <!-- NEW: Gallery Section -->
+    <!-- Gallery Section -->
     <section id="gallery" class="section">
         <div class="section-head">
             <p class="eyebrow">Portfolio</p>
@@ -200,7 +200,7 @@
         </div>
     </section>
 
-    <!-- NEW: Testimonials -->
+    <!-- Testimonials -->
     <section id="reviews" class="section bg-white">
         <div class="section-head">
             <p class="eyebrow">Testimonials</p>
@@ -225,7 +225,7 @@
         </div>
     </section>
 
-    <!-- NEW: FAQ & Contact Form -->
+    <!-- FAQ & Contact Form -->
     <section id="contact" class="section">
         <div class="split">
             
