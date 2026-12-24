@@ -27,6 +27,9 @@ a{color:inherit;text-decoration:none}
 .wrap{max-width:1180px;margin:0 auto;padding:0 5%}
 section{padding:96px 0}
 
+/* subtle kente/ankara accent strip */
+.kente-bar{height:6px;background:repeating-linear-gradient(90deg,var(--saffron) 0 24px,var(--hibiscus) 24px 40px,var(--indigo) 40px 68px,#1FA855 68px 80px)}
+
 /* buttons */
 .btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:999px;font-weight:600;font-size:1rem;border:2px solid transparent;cursor:pointer;font-family:inherit;transition:transform .2s,background .2s,color .2s}
 .btn:hover{transform:translateY(-2px)}
@@ -145,6 +148,7 @@ footer a.link{color:var(--saffron);font-weight:600}
 </head>
 <body>
 
+<div class="kente-bar" aria-hidden="true"></div>
 <header>
   <div class="wrap bar">
     <a class="brand" href="#top"><i></i>Princess Apparel</a>
@@ -176,7 +180,8 @@ footer a.link{color:var(--saffron);font-weight:600}
       </div>
     </div>
     <div class="arch">
-      <img src="6cd303-1-copy.jpg" style="object-position:center top" alt="Ankara gown custom-tailored by Princess Apparel">
+      <!-- TODO: Replace with hosted URL for your Ankara gown image -->
+      <img data-slot="ankara" src="" style="object-position:center top" alt="Ankara gown custom-tailored by Princess Apparel">
     </div>
   </div>
 </section>
@@ -190,7 +195,8 @@ footer a.link{color:var(--saffron);font-weight:600}
     <div class="cards">
       <article class="card">
         <div class="thumb">
-          <img src="6cd303-1-copy.jpg" alt="Ankara gown style" loading="lazy">
+          <!-- TODO: Replace with hosted URL for your Ankara gown image -->
+          <img data-slot="ankara" src="" alt="Ankara gown style" loading="lazy">
         </div>
         <div class="card-body">
           <h3>Ankara styles</h3>
@@ -201,7 +207,7 @@ footer a.link{color:var(--saffron);font-weight:600}
       </article>
       <article class="card">
         <div class="thumb">
-          <img src="https://media-api.xogrp.com/images/f7465fb9-5671-48e5-b417-051e5cf9bb71~rs_768.h-cr_0.0.1080.1440" alt="Bridal and Aso-Ebi" loading="lazy">
+          <img data-slot="asoebi" src="https://media-api.xogrp.com/images/f7465fb9-5671-48e5-b417-051e5cf9bb71~rs_768.h-cr_0.0.1080.1440" alt="Bridal and Aso-Ebi" loading="lazy">
         </div>
         <div class="card-body">
           <h3>Bridal and Aso-Ebi</h3>
@@ -212,7 +218,7 @@ footer a.link{color:var(--saffron);font-weight:600}
       </article>
       <article class="card">
         <div class="thumb">
-          <img src="https://i.etsystatic.com/21267747/r/il/ee03b0/2295602510/il_1080xN.2295602510_3dy5.jpg" alt="Agbada and kaftan" loading="lazy">
+          <img data-slot="agbada" src="https://i.etsystatic.com/21267747/r/il/ee03b0/2295602510/il_1080xN.2295602510_3dy5.jpg" alt="Agbada and kaftan" loading="lazy">
         </div>
         <div class="card-body">
           <h3>Agbada and kaftans</h3>
@@ -240,7 +246,8 @@ footer a.link{color:var(--saffron);font-weight:600}
 <section id="about">
   <div class="wrap split">
     <div class="photo">
-      <img src="0xjpgx86fe0b.jpg" alt="Tailor at work at Princess Apparel atelier" loading="lazy">
+      <!-- TODO: Replace with hosted URL for your Lagos atelier image -->
+      <img data-slot="tailor" src="" alt="Tailor at work at Princess Apparel atelier" loading="lazy">
     </div>
     <div>
       <h2>Started with one sewing table</h2>
@@ -255,10 +262,10 @@ footer a.link{color:var(--saffron);font-weight:600}
   <div class="wrap">
     <div class="head"><h2>Recent work</h2><p>Tap a photo to enlarge it. Message us if you would like something similar.</p></div>
     <div class="g-grid">
-      <button aria-label="View Ankara style"><img src="6cd303-1-copy.jpg" alt="Ankara style" loading="lazy"></button>
-      <button aria-label="View lace gown"><img src="https://media-api.xogrp.com/images/f7465fb9-5671-48e5-b417-051e5cf9bb71~rs_768.h-cr_0.0.1080.1440" alt="Lace gown" loading="lazy"></button>
-      <button aria-label="View Agbada"><img src="https://i.etsystatic.com/21267747/r/il/ee03b0/2295602510/il_1080xN.2295602510_3dy5.jpg" alt="Agbada" loading="lazy"></button>
-      <button aria-label="View tailor at work"><img src="0xjpgx86fe0b.jpg" alt="Tailor at work" loading="lazy"></button>
+      <button aria-label="View Ankara style"><img data-slot="ankara" src="" alt="Ankara style" loading="lazy"></button>
+      <button aria-label="View lace gown"><img data-slot="asoebi" src="https://media-api.xogrp.com/images/f7465fb9-5671-48e5-b417-051e5cf9bb71~rs_768.h-cr_0.0.1080.1440" alt="Lace gown" loading="lazy"></button>
+      <button aria-label="View Agbada"><img data-slot="agbada" src="https://i.etsystatic.com/21267747/r/il/ee03b0/2295602510/il_1080xN.2295602510_3dy5.jpg" alt="Agbada" loading="lazy"></button>
+      <button aria-label="View tailor at work"><img data-slot="tailor" src="" alt="Tailor at work" loading="lazy"></button>
     </div>
   </div>
 </section>
@@ -304,6 +311,40 @@ footer a.link{color:var(--saffron);font-weight:600}
 </div>
 
 <script>
+// African geometric SVG fallbacks (used when src is empty or fails to load)
+function makePatternDataUri(bg, accent, label) {
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+    <defs>
+      <pattern id="adire" width="80" height="80" patternUnits="userSpaceOnUse">
+        <rect width="80" height="80" fill="${bg}"/>
+        <circle cx="40" cy="40" r="26" fill="none" stroke="${accent}" stroke-opacity="0.35" stroke-width="3"/>
+        <polygon points="40,8 72,40 40,72 8,40" fill="none" stroke="#F7F5F2" stroke-opacity="0.22" stroke-width="2"/>
+      </pattern>
+    </defs>
+    <rect width="800" height="1000" fill="url(#adire)"/>
+    <rect x="64" y="280" width="672" height="440" rx="24" fill="#0B1429" fill-opacity="0.72" stroke="${accent}" stroke-width="4"/>
+    <text x="400" y="485" text-anchor="middle" fill="#F7F5F2" font-family="Georgia,serif" font-size="44" font-weight="700">${label}</text>
+    <text x="400" y="545" text-anchor="middle" fill="${accent}" font-family="sans-serif" font-size="22" letter-spacing="4">PRINCESS APPAREL</text>
+  </svg>`;
+  return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+}
+
+const FALLBACKS = {
+  ankara: makePatternDataUri('#A61E4D', '#F2A900', 'ANKARA COUTURE'),
+  asoebi: makePatternDataUri('#14213D', '#F2A900', 'BRIDAL & ASO-EBI'),
+  agbada: makePatternDataUri('#0B1429', '#F2A900', 'AGBADA & KAFTAN'),
+  tailor: makePatternDataUri('#14213D', '#1FA855', 'LAGOS ATELIER')
+};
+
+document.querySelectorAll('img[data-slot]').forEach(img => {
+  const key = img.dataset.slot;
+  const fallback = FALLBACKS[key] || FALLBACKS.ankara;
+  img.addEventListener('error', () => {
+    if (img.src !== fallback) img.src = fallback;
+  });
+  if (!img.getAttribute('src')) img.src = fallback;
+});
+
 // Mobile menu
 const menuBtn = document.getElementById('menuBtn');
 const nav = document.getElementById('nav');
