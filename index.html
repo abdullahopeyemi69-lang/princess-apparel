@@ -1,445 +1,348 @@
 <!DOCTYPE html>
-<html lang="en" style="background-color: #FDFBF7 !important; color-scheme: light only;">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Princess Apparel | Premium Nigerian Tailoring</title>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --terracotta: #C85A17;
-            --emerald: #0A5C36;
-            --gold: #D4AF37;
-            --sand: #FDFBF7;
-            --text: #1A1A1A;
-            --muted: #5A5A5A;
-            --border: #E8E0D5;
-            color-scheme: light;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Princess Apparel | Custom Nigerian Tailoring in Lagos</title>
+<meta name="description" content="Made-to-measure Ankara, Aso-Ebi, Agbada and bridal outfits, sewn by hand and delivered across Nigeria. Order on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --indigo:#14213D; --ink:#0B1429; --cotton:#F7F5F2; --paper:#FFFFFF;
+  --saffron:#F2A900; --hibiscus:#A61E4D; --text:#1B2233; --muted:#59627A; --line:#E3E0DA;
+  --wa:#1FA855; color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;font-family:'Figtree',system-ui,sans-serif;background:var(--cotton);color:var(--text);line-height:1.7;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:700;line-height:1.12;margin:0 0 14px;letter-spacing:-.01em}
+h1{font-size:clamp(2.4rem,6vw,4.4rem)}
+h2{font-size:clamp(1.9rem,4vw,2.9rem)}
+h3{font-size:1.4rem}
+p{margin:0 0 16px;color:var(--muted);max-width:62ch}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--saffron);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 5%}
+section{padding:96px 0}
 
-        * { box-sizing: border-box; }
-        
-        body { 
-            margin: 0; 
-            font-family: 'Montserrat', sans-serif; 
-            background-color: #FDFBF7 !important; 
-            color: #1A1A1A !important; 
-            line-height: 1.8; 
-            -webkit-font-smoothing: antialiased;
-            background-image: radial-gradient(#E8E0D5 1px, transparent 1px);
-            background-size: 20px 20px;
-            overflow-x: hidden;
-        }
-        
-        h1, h2, h3, .brand { font-family: 'Cinzel', serif; margin: 0 0 15px; color: var(--text); font-weight: 700; }
-        h1 { font-size: 3.5rem; line-height: 1.1; }
-        h2 { font-size: 2.5rem; }
-        p { margin: 0 0 20px; color: var(--muted); }
-        a { text-decoration: none; }
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:999px;font-weight:600;font-size:1rem;border:2px solid transparent;cursor:pointer;font-family:inherit;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{background:#188c48}
+.btn-saffron{background:var(--saffron);color:var(--ink)}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:#fff;color:var(--indigo)}
+.btn-line{border-color:var(--indigo);color:var(--indigo);padding:11px 22px;font-size:.95rem}
+.btn-line:hover{background:var(--indigo);color:#fff}
 
-        /* --- UI UPGRADE 1: Scroll Animations --- */
-        .reveal {
-            opacity: 0;
-            transform: translateY(50px);
-            transition: all 0.8s ease-out;
-        }
-        .reveal.active {
-            opacity: 1;
-            transform: translateY(0);
-        }
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(247,245,242,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:70px}
+.brand{font-family:'Fraunces',serif;font-weight:700;font-size:1.45rem;color:var(--indigo);display:flex;align-items:center;gap:10px}
+.brand i{width:12px;height:12px;background:var(--saffron);border-radius:50%;display:inline-block}
+nav{display:flex;align-items:center;gap:30px}
+nav a{font-weight:500;color:var(--text)}
+nav a:hover{color:var(--hibiscus)}
+nav .btn{padding:10px 22px;color:#fff;background:var(--indigo)}
+nav .btn:hover{background:var(--hibiscus);color:#fff}
+.menu-btn{display:none;background:none;border:0;font-size:1.7rem;color:var(--indigo);cursor:pointer;padding:6px}
 
-        /* Header */
-        header { 
-            position: sticky; top: 0; 
-            background: rgba(253, 251, 247, 0.95); 
-            backdrop-filter: blur(10px);
-            border-bottom: 3px solid var(--gold); 
-            padding: 15px 5%; 
-            display: flex; justify-content: space-between; align-items: center; z-index: 100; 
-            transition: all 0.3s;
-        }
-        header.scrolled { padding: 10px 5%; box-shadow: 0 5px 20px rgba(0,0,0,0.05); }
-        .brand { font-size: 1.8rem; display: flex; align-items: center; gap: 10px; color: var(--emerald); }
-        .brand-icon { font-size: 1.5rem; }
-        
-        .mobile-menu-btn { display: none; font-size: 1.5rem; cursor: pointer; background: none; border: none; color: var(--emerald); }
-        nav { display: flex; gap: 30px; align-items: center; }
-        nav a { color: var(--text); font-weight: 600; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; transition: color 0.3s; }
-        nav a:hover { color: var(--terracotta); }
-        .nav-btn { background: var(--emerald); color: white !important; padding: 12px 24px; border-radius: 4px; transition: all 0.3s; }
-        .nav-btn:hover { background: var(--terracotta); transform: translateY(-2px); box-shadow: 0 5px 15px rgba(200, 90, 23, 0.3); }
+/* hero: adire indigo-dye inspired pattern */
+.hero{background:
+  radial-gradient(circle at 20% 30%,rgba(255,255,255,.07) 0 3px,transparent 4px) 0 0/46px 46px,
+  radial-gradient(circle at 70% 70%,rgba(242,169,0,.12) 0 2px,transparent 3px) 0 0/46px 46px,
+  var(--indigo);
+  color:#fff;padding:90px 0 100px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.hero h1{color:#fff}
+.hero p{color:#CBD2E4;font-size:1.15rem;margin-bottom:32px}
+.hero-btns{display:flex;flex-wrap:wrap;gap:14px}
+.hero-facts{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:38px;padding-top:26px;border-top:1px solid rgba(255,255,255,.18);font-size:.95rem;color:#CBD2E4}
+.hero-facts b{color:var(--saffron);font-weight:600}
+.arch{aspect-ratio:4/5;border-radius:999px 999px 18px 18px;overflow:hidden;border:4px solid var(--saffron);background:linear-gradient(160deg,var(--hibiscus),var(--indigo));box-shadow:18px 18px 0 rgba(0,0,0,.25)}
+.arch img{width:100%;height:100%;object-fit:cover;display:block}
 
-        /* Hero */
-        .hero { 
-            background: linear-gradient(rgba(10, 92, 54, 0.8), rgba(200, 90, 23, 0.6)), url('https://images.pexels.com/photos/2887766/pexels-photo-2887766.jpeg?auto=compress&cs=tinysrgb&w=1920') center/cover; 
-            color: white; padding: 160px 5% 120px; text-align: center; position: relative;
-            border-bottom: 5px solid var(--gold);
-        }
-        .hero h1 { color: white; max-width: 900px; margin: 0 auto 20px; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); }
-        .hero p { max-width: 700px; margin: 0 auto 40px; font-size: 1.2rem; color: #f0f0f0; }
-        .hero-btns { display: flex; justify-content: center; gap: 20px; }
+/* collections */
+.head{max-width:640px;margin-bottom:52px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:28px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.thumb{aspect-ratio:4/5;background:linear-gradient(160deg,#e9e4dc,#d8d2c7);overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card-body{padding:24px;display:flex;flex-direction:column;flex:1}
+.card-body p{flex:1}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.price{font-weight:600;color:var(--hibiscus);font-size:1.1rem}
+.price small{display:block;color:var(--muted);font-weight:400;font-size:.8rem}
 
-        /* Buttons */
-        .btn { display: inline-block; padding: 16px 35px; border-radius: 4px; font-weight: 600; font-size: 1rem; transition: all 0.3s; border: none; cursor: pointer; letter-spacing: 1px; text-transform: uppercase; }
-        .btn:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
-        .btn-wa { background: #25D366; color: #fff; }
-        .btn-gold { background: var(--gold); color: #fff; }
-        .btn-outline { background: transparent; color: white; border: 2px solid white; }
-        .btn-outline:hover { background: white; color: var(--emerald); }
+/* process */
+.steps{background:var(--paper);border-block:1px solid var(--line)}
+.step-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:36px;counter-reset:s;padding:0;margin:0;list-style:none}
+.step-list li{counter-increment:s;position:relative;padding-top:58px}
+.step-list li::before{content:counter(s);position:absolute;top:0;left:0;width:44px;height:44px;border-radius:50%;background:var(--indigo);color:var(--saffron);font-family:'Fraunces',serif;font-weight:700;font-size:1.2rem;display:grid;place-items:center}
+.step-list h3{font-size:1.2rem;margin-bottom:6px}
 
-        /* Layout */
-        .section { padding: 100px 5%; max-width: 1200px; margin: 0 auto; }
-        .section-head { text-align: center; max-width: 700px; margin: 0 auto 60px; }
-        .eyebrow { text-transform: uppercase; letter-spacing: 4px; font-size: 0.85rem; font-weight: 600; color: var(--terracotta); margin-bottom: 15px; display: block; }
-        .bg-white { background-color: white !important; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); border: 1px solid var(--border); }
+/* about */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.photo{aspect-ratio:1/1;border-radius:18px;overflow:hidden;background:linear-gradient(160deg,var(--indigo),var(--hibiscus));box-shadow:-16px 16px 0 var(--saffron)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
 
-        /* --- UI UPGRADE 2: Interactive Cards --- */
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px; }
-        .card { 
-            background-color: white !important; 
-            border-radius: 8px; 
-            overflow: hidden; 
-            box-shadow: 0 10px 20px rgba(0,0,0,0.05); 
-            transition: all 0.4s ease; 
-            border-top: 5px solid var(--terracotta);
-            cursor: pointer;
-        }
-        .card:hover { transform: translateY(-15px); box-shadow: 0 20px 40px rgba(0,0,0,0.12); }
-        .card-img-wrap { height: 380px; overflow: hidden; position: relative; }
-        .card img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
-        .card:hover img { transform: scale(1.1); }
-        .card-body { padding: 30px; }
-        .card h3 { font-size: 1.6rem; margin-bottom: 10px; color: var(--emerald); }
-        .price { color: var(--terracotta); font-weight: 700; font-size: 1.2rem; margin-top: 15px; display: block; }
+/* gallery */
+.gallery{background:var(--ink);color:#fff}
+.gallery h2{color:#fff}.gallery p{color:#AEB6CC}
+.g-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.g-grid button{padding:0;border:0;border-radius:12px;overflow:hidden;aspect-ratio:3/4;cursor:zoom-in;background:linear-gradient(160deg,#243255,#3a1d36)}
+.g-grid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.g-grid button:hover img{transform:scale(1.06)}
+.lightbox{position:fixed;inset:0;background:rgba(5,9,20,.92);display:none;align-items:center;justify-content:center;z-index:200;padding:20px}
+.lightbox.show{display:flex}
+.lightbox img{max-width:100%;max-height:88vh;border-radius:12px;border:3px solid var(--saffron)}
+.lb-x{position:absolute;top:18px;right:22px;background:none;border:0;color:#fff;font-size:2.4rem;cursor:pointer;line-height:1}
 
-        /* About Section */
-        .split { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
-        .split img { width: 100%; height: 500px; object-fit: cover; border-radius: 8px; box-shadow: -20px 20px 0 var(--emerald); border: 3px solid var(--gold); }
-        .split-content h2 { font-size: 2.8rem; color: var(--emerald); }
+/* faq + form */
+.faq details{background:var(--paper);border:1px solid var(--line);border-radius:14px;margin-bottom:12px}
+.faq summary{padding:18px 22px;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px;color:var(--indigo)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';font-size:1.4rem;line-height:1;color:var(--hibiscus)}
+.faq details[open] summary::after{content:'–'}
+.faq details p{padding:0 22px;margin:0 0 18px}
+.form{background:var(--paper);border:1px solid var(--line);border-top:5px solid var(--saffron);border-radius:18px;padding:36px}
+.field{margin-bottom:18px}
+.field label{display:block;font-weight:600;font-size:.92rem;margin-bottom:6px}
+.field input,.field textarea{width:100%;padding:14px;border:1px solid #CFCBC3;border-radius:10px;font:inherit;background:#FBFAF8;color:var(--text)}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--indigo);box-shadow:0 0 0 3px rgba(20,33,61,.15);background:#fff}
 
-        /* --- UI UPGRADE 3: Lightbox Gallery --- */
-        .gallery-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
-        .gallery-grid img { width: 100%; height: 350px; object-fit: cover; border-radius: 8px; transition: all 0.3s; border: 2px solid var(--gold); cursor: zoom-in; }
-        .gallery-grid img:hover { transform: scale(1.03); filter: brightness(1.1); box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+/* footer */
+footer{background:var(--indigo);color:#CBD2E4;padding:60px 0 30px;text-align:center}
+footer h3{color:#fff;font-size:1.8rem}
+footer p{margin-inline:auto;color:#CBD2E4}
+footer a.link{color:var(--saffron);font-weight:600}
+.legal{margin-top:34px;padding-top:20px;border-top:1px solid rgba(255,255,255,.15);font-size:.88rem}
 
-        /* Lightbox Modal */
-        .lightbox { display: none; position: fixed; z-index: 1000; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.85); backdrop-filter: blur(5px); justify-content: center; align-items: center; opacity: 0; transition: opacity 0.3s ease; }
-        .lightbox.show { display: flex; opacity: 1; }
-        .lightbox img { max-width: 90%; max-height: 85vh; border-radius: 8px; border: 3px solid var(--gold); box-shadow: 0 20px 50px rgba(0,0,0,0.5); }
-        .close-lightbox { position: absolute; top: 30px; right: 40px; color: white; font-size: 40px; cursor: pointer; transition: color 0.3s; }
-        .close-lightbox:hover { color: var(--terracotta); }
+/* floating */
+.wa-float{position:fixed;right:22px;bottom:22px;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;z-index:60;box-shadow:0 8px 22px rgba(0,0,0,.28);transition:transform .2s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:32px;height:32px;fill:#fff}
 
-        /* FAQ */
-        .faq-item { background-color: white !important; border: 1px solid var(--border); border-radius: 8px; margin-bottom: 15px; border-left: 4px solid var(--terracotta); transition: all 0.3s; }
-        .faq-item:hover { box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
-        .faq-question { padding: 20px; font-weight: 600; cursor: pointer; display: flex; justify-content: space-between; align-items: center; margin: 0; color: var(--emerald); font-size: 1.1rem; }
-        .faq-answer { padding: 0 20px; max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out, padding 0.3s ease-out; color: var(--muted); }
-        .faq-item.active .faq-answer { max-height: 300px; padding: 0 20px 20px 20px; }
-        .faq-item.active .faq-question { color: var(--terracotta); }
-        .faq-item.active { border-left: 4px solid var(--emerald); }
-
-        /* Contact Form */
-        .form-box { background-color: white !important; padding: 40px; border-radius: 8px; box-shadow: 0 15px 35px rgba(0,0,0,0.08); border-top: 5px solid var(--gold); }
-        .form-group { margin-bottom: 20px; }
-        .form-group label { display: block; font-weight: 600; margin-bottom: 8px; font-size: 0.9rem; color: var(--text); }
-        .form-group input, .form-group textarea { width: 100%; padding: 15px; border: 1px solid var(--border); border-radius: 4px; font-family: 'Montserrat', sans-serif; background-color: #FAFAFA !important; color: var(--text) !important; font-size: 1rem; transition: border 0.3s; }
-        .form-group input:focus, .form-group textarea:focus { outline: none; border-color: var(--terracotta); background-color: white !important; box-shadow: 0 0 0 3px rgba(200, 90, 23, 0.1); }
-
-        /* Footer */
-        footer { background-color: var(--emerald) !important; color: #E8E0D5; padding: 60px 5%; text-align: center; border-top: 5px solid var(--gold); }
-        footer h3 { color: var(--gold); font-family: 'Cinzel', serif; font-size: 2rem; margin-bottom: 10px; }
-        footer a { color: var(--gold); font-weight: 600; transition: color 0.3s; }
-        footer a:hover { color: white; }
-        .footer-bottom { margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.2); font-size: 0.9rem; }
-
-        /* --- UI UPGRADE 4 & 5: Pulsing WA & Scroll-To-Top --- */
-        .wa-float { 
-            position: fixed; bottom: 40px; right: 40px; background: #25D366; width: 65px; height: 65px; border-radius: 50%; 
-            display: flex; justify-content: center; align-items: center; z-index: 100; 
-            box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4); transition: transform 0.3s; 
-            animation: pulse 2s infinite;
-        }
-        @keyframes pulse {
-            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
-            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
-            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
-        }
-        .wa-float:hover { transform: scale(1.1); animation: none; }
-        .wa-float svg { width: 35px; height: 35px; fill: white; }
-
-        .scroll-top {
-            position: fixed; bottom: 40px; left: 40px; background: var(--terracotta); color: white; width: 50px; height: 50px; 
-            border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 1.5rem; 
-            cursor: pointer; opacity: 0; visibility: hidden; transition: all 0.3s; z-index: 100; border: none; box-shadow: 0 5px 15px rgba(0,0,0,0.2);
-        }
-        .scroll-top.visible { opacity: 1; visibility: visible; }
-        .scroll-top:hover { background: var(--emerald); transform: translateY(-5px); }
-
-        /* Mobile */
-        @media (max-width: 768px) {
-            h1 { font-size: 2.5rem; }
-            .hero { padding: 120px 5%; }
-            .split { grid-template-columns: 1fr; }
-            .split img { height: 350px; box-shadow: -10px 10px 0 var(--emerald); }
-            .gallery-grid { grid-template-columns: 1fr; }
-            .mobile-menu-btn { display: block; }
-            nav { display: none; flex-direction: column; position: absolute; top: 70px; left: 0; right: 0; background: white; padding: 30px; border-bottom: 3px solid var(--gold); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
-            nav.active { display: flex; }
-            .hero-btns { flex-direction: column; }
-            .wa-float { bottom: 20px; right: 20px; width: 55px; height: 55px; }
-            .scroll-top { bottom: 20px; left: 20px; width: 45px; height: 45px; }
-        }
-    </style>
+@media (max-width:860px){
+  section{padding:68px 0}
+  .hero{padding:56px 0 70px}
+  .hero-grid,.split{grid-template-columns:1fr;gap:44px}
+  .arch{max-width:340px;margin:0 auto}
+  .g-grid{grid-template-columns:repeat(2,1fr)}
+  .menu-btn{display:block}
+  nav{display:none;position:absolute;top:70px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--cotton);padding:12px 5% 22px;border-bottom:1px solid var(--line)}
+  nav.open{display:flex}
+  nav a{padding:14px 0;border-bottom:1px solid var(--line)}
+  nav .btn{margin-top:14px;justify-content:center;border:0}
+  .photo{box-shadow:-10px 10px 0 var(--saffron)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
 </head>
 <body>
 
-    <header id="navbar">
-        <div class="brand"><span class="brand-icon">👑</span> Princess Apparel</div>
-        <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
-        <nav id="nav-menu">
-            <a href="#services" onclick="toggleMenu()">Collections</a>
-            <a href="#about" onclick="toggleMenu()">Our Heritage</a>
-            <a href="#gallery" onclick="toggleMenu()">Gallery</a>
-            <a href="#contact" class="nav-btn" onclick="toggleMenu()">Book a Fitting</a>
-        </nav>
-    </header>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><i></i>Princess Apparel</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#collections">Collections</a>
+      <a href="#process">How it works</a>
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#order" class="btn">Book a fitting</a>
+    </nav>
+  </div>
+</header>
 
-    <section class="hero">
-        <span class="eyebrow" style="color: var(--gold);">Proudly Made in Nigeria</span>
-        <h1>Wear Your Culture with Pride</h1>
-        <p>Exquisite Ankara styles, perfectly tailored Agbadas, and stunning Aso-Ebi for your Owambe. Handcrafted in Nigeria, made for you.</p>
-        <div class="hero-btns">
-            <a href="https://wa.me/2348032485314?text=Hello%20Princess%20Apparel,%20I%20saw%20your%20website%20and%20I%20would%20like%20to%20place%20an%20order." class="btn btn-wa" target="_blank">Order on WhatsApp</a>
-            <a href="#gallery" class="btn btn-outline">View Portfolio</a>
-        </div>
-    </section>
-
-    <!-- Services Section -->
-    <section id="services" class="section reveal">
-        <div class="section-head">
-            <span class="eyebrow">Our Expertise</span>
-            <h2>Signature Nigerian Collections</h2>
-            <p>From vibrant Ankara to grand wedding attire, every piece is measured, cut, and sewn by hand.</p>
-        </div>
-
-        <div class="grid">
-            <article class="card">
-                <div class="card-img-wrap">
-                    <img src="https://images.pexels.com/photos/2887766/pexels-photo-2887766.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Ankara Gown">
-                </div>
-                <div class="card-body">
-                    <h3>Ankara Styles</h3>
-                    <p>Bold, vibrant prints tailored into elegant gowns, two-pieces, and jumpsuits for any occasion.</p>
-                    <span class="price">From ₦25,000</span>
-                </div>
-            </article>
-
-            <article class="card">
-                <div class="card-img-wrap">
-                    <img src="https://images.unsplash.com/photo-1583391733958-d25e07fac04f?auto=format&fit=crop&w=800&q=80" alt="Bridal & Aso-Ebi">
-                </div>
-                <div class="card-body">
-                    <h3>Bridal & Aso-Ebi</h3>
-                    <p>Coordinated lace, Gele, and fabric outfits for the bride and the entire family.</p>
-                    <span class="price">From ₦45,000</span>
-                </div>
-            </article>
-
-            <article class="card">
-                <div class="card-img-wrap">
-                    <img src="https://images.unsplash.com/photo-1596700814824-8db18542c75b?auto=format&fit=crop&w=800&q=80" alt="Agbada and Kaftans">
-                </div>
-                <div class="card-body">
-                    <h3>Agbada & Kaftans</h3>
-                    <p>Classic men's traditional wear, heavily embroidered and tailored for a royal fit.</p>
-                    <span class="price">From ₦20,000</span>
-                </div>
-            </article>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="section bg-white reveal" style="padding: 80px 5%;">
-        <div class="split">
-            <img src="https://images.unsplash.com/photo-1558670967-49b09f7c2f09?auto=format&fit=crop&w=800&q=80" alt="Nigerian tailor at work">
-            <div class="split-content">
-                <span class="eyebrow">Our Heritage</span>
-                <h2>The Art of Nigerian Fashion</h2>
-                <p>Princess Apparel started with a simple belief: everyone deserves clothes that fit them perfectly and celebrate their roots. What began as a small sewing table has grown into a premium tailoring business serving brides, families, and professionals across Nigeria.</p>
-                <p>Every outfit is measured, cut, and finished by hand. We take time with the details — the embroidery, the lining, the way an Ankara fabric falls — because that's what makes a garment feel truly yours.</p>
-                <a href="#contact" class="btn btn-gold" style="margin-top: 10px;">Book a Fitting</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Gallery Section -->
-    <section id="gallery" class="section reveal">
-        <div class="section-head">
-            <span class="eyebrow">Portfolio</span>
-            <h2>Our Recent Work</h2>
-            <p>Click any image to view it in full screen. Message us if you'd like a similar style.</p>
-        </div>
-        <div class="gallery-grid">
-            <img src="https://images.pexels.com/photos/2887766/pexels-photo-2887766.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Ankara Style" onclick="openLightbox(this.src)">
-            <img src="https://images.unsplash.com/photo-1583391733958-d25e07fac04f?auto=format&fit=crop&w=1000&q=80" alt="Lace Gown" onclick="openLightbox(this.src)">
-            <img src="https://images.unsplash.com/photo-1596700814824-8db18542c75b?auto=format&fit=crop&w=1000&q=80" alt="Agbada" onclick="openLightbox(this.src)">
-            <img src="https://images.pexels.com/photos/10309560/pexels-photo-10309560.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Traditional Wear" onclick="openLightbox(this.src)">
-        </div>
-    </section>
-
-    <!-- FAQ & Contact Form -->
-    <section id="contact" class="section bg-white reveal" style="padding: 80px 5%;">
-        <div class="split">
-            
-            <!-- FAQ -->
-            <div>
-                <span class="eyebrow">Got Questions?</span>
-                <h2>Frequently Asked Questions</h2>
-                
-                <div class="faq-item">
-                    <div class="faq-question" onclick="toggleFaq(this)">How long does it take to sew an outfit? <span>+</span></div>
-                    <div class="faq-answer"><p>Depending on the style, a standard outfit takes 5–7 days. Bridal wear and heavily embroidered Agbadas can take 2–3 weeks. We also offer express delivery if you have an urgent Owambe.</p></div>
-                </div>
-
-                <div class="faq-item">
-                    <div class="faq-question" onclick="toggleFaq(this)">Can I send my measurements online? <span>+</span></div>
-                    <div class="faq-answer"><p>Yes! We can send you a simple measurement guide on WhatsApp. However, for bridal wear, we strongly recommend coming in person for a physical fitting.</p></div>
-                </div>
-
-                <div class="faq-item">
-                    <div class="faq-question" onclick="toggleFaq(this)">Do you deliver outside Lagos? <span>+</span></div>
-                    <div class="faq-answer"><p>Yes, we deliver nationwide using reliable courier services. Delivery fees depend on your location in Nigeria.</p></div>
-                </div>
-            </div>
-
-            <!-- Form -->
-            <div>
-                <div class="form-box">
-                    <h2 style="font-size: 2rem; color: var(--emerald);">Start Your Order</h2>
-                    <p>Fill this form and we will reply you on WhatsApp immediately.</p>
-                    
-                    <form id="waForm" onsubmit="sendToWhatsApp(event)">
-                        <div class="form-group">
-                            <label>Your Name</label>
-                            <input type="text" id="name" required placeholder="e.g. Jane Doe">
-                        </div>
-                        <div class="form-group">
-                            <label>What style do you need?</label>
-                            <input type="text" id="style" required placeholder="e.g. Ankara gown, Agbada, Aso-Ebi">
-                        </div>
-                        <div class="form-group">
-                            <label>Extra Details (Optional)</label>
-                            <textarea id="details" rows="3" placeholder="Tell us about your event date or fabric..."></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-wa" style="width: 100%;">Send on WhatsApp</button>
-                    </form>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <footer>
-        <h3>Princess Apparel</h3>
-        <p style="color: #E8E0D5;">Premium Nigerian Custom Tailoring. Made to measure, made with love.</p>
-        <p><a href="https://wa.me/2348032485314" target="_blank">WhatsApp: 0803 248 5314</a></p>
-        <div class="footer-bottom">
-            © 2026 Princess Apparel. Proudly Made in Nigeria 🇳🇬
-        </div>
-    </footer>
-
-    <!-- Floating Buttons -->
-    <a class="wa-float" href="https://wa.me/2348032485314" target="_blank" aria-label="Chat on WhatsApp">
-        <svg viewBox="0 0 24 24">
-            <path d="M17.5 14.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2s-.8 1-1 1.2c-.2.2-.4.3-.7.1-.3-.2-1.2-.5-2.3-1.5-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5s-.7-1.7-1-2.3c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/>
-            <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/>
-        </svg>
-    </a>
-    
-    <button class="scroll-top" id="scrollTopBtn" onclick="scrollToTop()">↑</button>
-
-    <!-- Lightbox Modal -->
-    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
-        <span class="close-lightbox">&times;</span>
-        <img id="lightbox-img" src="" alt="Zoomed Image">
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Clothes sewn to fit you, and your culture.</h1>
+      <p>Ankara gowns, Agbada, Aso-Ebi and bridal wear, measured and finished by hand in Nigeria. Tell us your style and event date on WhatsApp and we will take it from there.</p>
+      <div class="hero-btns">
+        <a class="btn btn-saffron" href="https://wa.me/2348032485314?text=Hello%20Princess%20Apparel%2C%20I%20saw%20your%20website%20and%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener">Order on WhatsApp</a>
+        <a class="btn btn-ghost" href="#gallery">See our work</a>
+      </div>
+      <div class="hero-facts">
+        <span><b>Made to measure</b> for every order</span>
+        <span><b>Express</b> sewing for urgent events</span>
+        <span><b>Nationwide</b> delivery</span>
+      </div>
     </div>
+    <div class="arch">
+      <img src="https://placehold.co/800x1000/A61E4D/F7F5F2?text=Ankara+Editorial" style="object-position:center top" alt="Ankara gown by Princess Apparel">
+    </div>
+  </div>
+</section>
 
-    <!-- JavaScript -->
-    <script>
-        // 1. Mobile Menu
-        function toggleMenu() {
-            document.getElementById('nav-menu').classList.toggle('active');
-        }
+<section id="collections">
+  <div class="wrap">
+    <div class="head">
+      <h2>What we sew</h2>
+      <p>Every piece is cut and stitched to your measurements. Prices below are starting points; final price depends on style and fabric.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="thumb">
+          <img src="https://placehold.co/800x1000/A61E4D/F7F5F2?text=Ankara+Styles" alt="Ankara gown" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Ankara styles</h3>
+          <p>Bold prints tailored into gowns, two-pieces and jumpsuits for any occasion.</p>
+          <div class="row"><span class="price"><small>From</small>₦25,000</span>
+          <a class="btn btn-line" target="_blank" rel="noopener" href="https://wa.me/2348032485314?text=Hello%20Princess%20Apparel%2C%20I%20want%20an%20Ankara%20style.">Order this</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb">
+          <img src="https://media-api.xogrp.com/images/f7465fb9-5671-48e5-b417-051e5cf9bb71~rs_768.h-cr_0.0.1080.1440" alt="Bridal and Aso-Ebi" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Bridal and Aso-Ebi</h3>
+          <p>Matching lace, gele and fabric outfits for the bride and the whole family.</p>
+          <div class="row"><span class="price"><small>From</small>₦45,000</span>
+          <a class="btn btn-line" target="_blank" rel="noopener" href="https://wa.me/2348032485314?text=Hello%20Princess%20Apparel%2C%20I%20want%20Bridal%20or%20Aso-Ebi%20outfits.">Order this</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb">
+          <img src="https://i.etsystatic.com/21267747/r/il/ee03b0/2295602510/il_1080xN.2295602510_3dy5.jpg" alt="Agbada and kaftan" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Agbada and kaftans</h3>
+          <p>Classic men's traditional wear with rich embroidery and a sharp, comfortable fit.</p>
+          <div class="row"><span class="price"><small>From</small>₦20,000</span>
+          <a class="btn btn-line" target="_blank" rel="noopener" href="https://wa.me/2348032485314?text=Hello%20Princess%20Apparel%2C%20I%20want%20an%20Agbada%20or%20Kaftan.">Order this</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
 
-        // 2. FAQ Accordion
-        function toggleFaq(element) {
-            const item = element.parentElement;
-            const isActive = item.classList.contains('active');
-            document.querySelectorAll('.faq-item').forEach(el => el.classList.remove('active'));
-            if (!isActive) {
-                item.classList.add('active');
-            }
-        }
+<section class="steps" id="process">
+  <div class="wrap">
+    <div class="head"><h2>How ordering works</h2></div>
+    <ol class="step-list">
+      <li><h3>Message us</h3><p>Send a photo of the style you like, or describe it, and tell us your event date.</p></li>
+      <li><h3>Share measurements</h3><p>Visit for a fitting, or we send you a simple measurement guide on WhatsApp.</p></li>
+      <li><h3>We sew</h3><p>Most outfits take 5 to 7 days. Bridal wear and heavy embroidery take 2 to 3 weeks.</p></li>
+      <li><h3>Pick up or delivery</h3><p>Collect your outfit, or we send it anywhere in Nigeria by courier.</p></li>
+    </ol>
+  </div>
+</section>
 
-        // 3. WhatsApp Form
-        function sendToWhatsApp(event) {
-            event.preventDefault();
-            const name = document.getElementById('name').value;
-            const style = document.getElementById('style').value;
-            const details = document.getElementById('details').value;
-            const phone = "2348032485314"; 
-            let message = `Hello Princess Apparel!%0A%0AMy name is *${name}*.%0A%0AI am interested in: *${style}*.`;
-            if (details !== "") {
-                message += `%0A%0AExtra Details: ${details}`;
-            }
-            window.open(`https://wa.me/${phone}?text=${message}`, '_blank');
-        }
+<section id="about">
+  <div class="wrap split">
+    <div class="photo">
+      <img src="https://placehold.co/800x800/14213D/F2A900?text=Lagos+Atelier" alt="Tailor at work" loading="lazy">
+    </div>
+    <div>
+      <h2>Started with one sewing table</h2>
+      <p>Princess Apparel began with a simple belief: everyone deserves clothes that fit perfectly and celebrate where they come from. Today we dress brides, families and professionals across Nigeria.</p>
+      <p>We spend time on the details: the embroidery, the lining, the way an Ankara fabric falls. That is what makes an outfit feel like yours.</p>
+      <a href="#order" class="btn btn-saffron">Book a fitting</a>
+    </div>
+  </div>
+</section>
 
-        // 4. Scroll Animations (UI Upgrade)
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach((entry) => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('active');
-                }
-            });
-        }, { threshold: 0.1 });
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="head"><h2>Recent work</h2><p>Tap a photo to enlarge it. Message us if you would like something similar.</p></div>
+    <div class="g-grid">
+      <button aria-label="View Ankara style"><img src="https://placehold.co/600x800/A61E4D/F7F5F2?text=Ankara+Style" alt="Ankara style" loading="lazy"></button>
+      <button aria-label="View lace gown"><img src="https://media-api.xogrp.com/images/f7465fb9-5671-48e5-b417-051e5cf9bb71~rs_768.h-cr_0.0.1080.1440" alt="Lace gown" loading="lazy"></button>
+      <button aria-label="View Agbada"><img src="https://i.etsystatic.com/21267747/r/il/ee03b0/2295602510/il_1080xN.2295602510_3dy5.jpg" alt="Agbada" loading="lazy"></button>
+      <button aria-label="View atelier detail"><img src="https://placehold.co/600x800/14213D/F2A900?text=Atelier+Detail" alt="Atelier detail" loading="lazy"></button>
+    </div>
+  </div>
+</section>
 
-        document.querySelectorAll('.reveal').forEach((el) => {
-            observer.observe(el);
-        });
+<section id="order">
+  <div class="wrap split" style="align-items:start">
+    <div class="faq">
+      <h2>Common questions</h2>
+      <details><summary>How long does an outfit take?</summary><p>A standard outfit takes 5 to 7 days. Bridal wear and heavily embroidered Agbada can take 2 to 3 weeks. Express sewing is available for urgent events.</p></details>
+      <details><summary>Can I send my measurements online?</summary><p>Yes. We will send you a simple measurement guide on WhatsApp. For bridal wear we recommend an in-person fitting.</p></details>
+      <details><summary>Do you deliver outside Lagos?</summary><p>Yes, we deliver nationwide by courier. The fee depends on your location.</p></details>
+    </div>
+    <div class="form">
+      <h2 style="font-size:2rem">Start your order</h2>
+      <p>Fill this in and it opens WhatsApp with your message ready to send.</p>
+      <form id="waForm">
+        <div class="field"><label for="name">Your name</label><input id="name" required placeholder="e.g. Jane Doe" autocomplete="name"></div>
+        <div class="field"><label for="style">What do you need?</label><input id="style" required placeholder="e.g. Ankara gown, Agbada, Aso-Ebi"></div>
+        <div class="field"><label for="details">Event date or fabric (optional)</label><textarea id="details" rows="3" placeholder="e.g. Wedding on 14 March, I have my own fabric"></textarea></div>
+        <button class="btn btn-wa" style="width:100%;justify-content:center" type="submit">Send on WhatsApp</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
 
-        // 5. Navbar Scroll Effect & Scroll to Top Button
-        const navbar = document.getElementById('navbar');
-        const scrollTopBtn = document.getElementById('scrollTopBtn');
+<footer>
+  <div class="wrap">
+    <h3>Princess Apparel</h3>
+    <p>Custom Nigerian tailoring. Made to measure, made with care.</p>
+    <p><a class="link" href="https://wa.me/2348032485314" target="_blank" rel="noopener">WhatsApp: 0803 248 5314</a></p>
+    <div class="legal">© 2026 Princess Apparel. Proudly made in Nigeria 🇳🇬</div>
+  </div>
+</footer>
 
-        window.onscroll = function() {
-            if (document.body.scrollTop > 50 || document.documentElement.scrollTop > 50) {
-                navbar.classList.add('scrolled');
-                scrollTopBtn.classList.add('visible');
-            } else {
-                navbar.classList.remove('scrolled');
-                scrollTopBtn.classList.remove('visible');
-            }
-        };
+<a class="wa-float" href="https://wa.me/2348032485314" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2s-.8 1-1 1.2c-.2.2-.4.3-.7.1-.3-.2-1.2-.5-2.3-1.5-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5s-.7-1.7-1-2.3c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+</a>
 
-        function scrollToTop() {
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        }
+<div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="Enlarged photo">
+  <button class="lb-x" id="lbX" aria-label="Close">&times;</button>
+  <img id="lbImg" src="" alt="">
+</div>
 
-        // 6. Lightbox Gallery (UI Upgrade)
-        const lightbox = document.getElementById('lightbox');
-        const lightboxImg = document.getElementById('lightbox-img');
+<script>
+// Mobile menu
+const menuBtn = document.getElementById('menuBtn');
+const nav = document.getElementById('nav');
+menuBtn.addEventListener('click', () => {
+  const open = nav.classList.toggle('open');
+  menuBtn.setAttribute('aria-expanded', open);
+});
+nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  nav.classList.remove('open');
+  menuBtn.setAttribute('aria-expanded', 'false');
+}));
 
-        function openLightbox(src) {
-            lightboxImg.src = src;
-            lightbox.classList.add('show');
-            document.body.style.overflow = 'hidden'; // Prevent background scrolling
-        }
+// Lightbox
+const lb = document.getElementById('lb');
+const lbImg = document.getElementById('lbImg');
+const lbX = document.getElementById('lbX');
+document.querySelectorAll('.g-grid button').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const img = btn.querySelector('img');
+    lbImg.src = img.src;
+    lbImg.alt = img.alt;
+    lb.classList.add('show');
+  });
+});
+lbX.addEventListener('click', () => lb.classList.remove('show'));
+lb.addEventListener('click', (e) => {
+  if (e.target === lb) lb.classList.remove('show');
+});
 
-        function closeLightbox() {
-            lightbox.classList.remove('show');
-            document.body.style.overflow = 'auto';
-        }
-    </script>
+// WhatsApp form
+document.getElementById('waForm').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const name = document.getElementById('name').value.trim();
+  const style = document.getElementById('style').value.trim();
+  const details = document.getElementById('details').value.trim();
+  let msg = `Hello Princess Apparel, my name is ${name}. I need: ${style}.`;
+  if (details) msg += ` Details: ${details}`;
+  window.open(`https://wa.me/2348032485314?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+});
+</script>
 </body>
 </html>
