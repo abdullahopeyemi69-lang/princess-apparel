@@ -1,3 +1,8 @@
+Here is the complete, updated HTML file with the `PHOTOS` configuration block already built into the `<script>` at the bottom.
+
+All you need to do is paste your hosted `https://...` links (or local filenames sitting in the same folder as your HTML file) inside the quotes for `ankara` and `tailor`:
+
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -180,7 +185,6 @@ footer a.link{color:var(--saffron);font-weight:600}
       </div>
     </div>
     <div class="arch">
-      <!-- TODO: Replace with hosted URL for your Ankara gown image -->
       <img data-slot="ankara" src="" style="object-position:center top" alt="Ankara gown custom-tailored by Princess Apparel">
     </div>
   </div>
@@ -195,7 +199,6 @@ footer a.link{color:var(--saffron);font-weight:600}
     <div class="cards">
       <article class="card">
         <div class="thumb">
-          <!-- TODO: Replace with hosted URL for your Ankara gown image -->
           <img data-slot="ankara" src="" alt="Ankara gown style" loading="lazy">
         </div>
         <div class="card-body">
@@ -246,7 +249,6 @@ footer a.link{color:var(--saffron);font-weight:600}
 <section id="about">
   <div class="wrap split">
     <div class="photo">
-      <!-- TODO: Replace with hosted URL for your Lagos atelier image -->
       <img data-slot="tailor" src="" alt="Tailor at work at Princess Apparel atelier" loading="lazy">
     </div>
     <div>
@@ -311,6 +313,12 @@ footer a.link{color:var(--saffron);font-weight:600}
 </div>
 
 <script>
+// Put your hosted URLs (or local filenames next to index.html) here:
+const PHOTOS = {
+  ankara: "", // e.g. "https://i.ibb.co/xxxx/ankara.jpg"
+  tailor: "", // e.g. "https://i.ibb.co/xxxx/tailor.jpg"
+};
+
 // African geometric SVG fallbacks (used when src is empty or fails to load)
 function makePatternDataUri(bg, accent, label) {
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
@@ -342,7 +350,11 @@ document.querySelectorAll('img[data-slot]').forEach(img => {
   img.addEventListener('error', () => {
     if (img.src !== fallback) img.src = fallback;
   });
-  if (!img.getAttribute('src')) img.src = fallback;
+  if (PHOTOS[key]) {
+    img.src = PHOTOS[key];
+  } else if (!img.getAttribute('src')) {
+    img.src = fallback;
+  }
 });
 
 // Mobile menu
@@ -387,3 +399,5 @@ document.getElementById('waForm').addEventListener('submit', (e) => {
 </script>
 </body>
 </html>
+
+```
