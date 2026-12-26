@@ -233,7 +233,7 @@ footer a.link{color:var(--saffron);font-weight:600}
 <section id="about">
   <div class="wrap split">
     <div class="photo">
-      <img data-slot="tailor" src="" alt="Tailor at work at Princess Apparel atelier" loading="lazy">
+      <img data-slot="tailor" src="" alt="Steam press stoning machine at Princess Apparel" loading="lazy">
     </div>
     <div>
       <h2>Started with one sewing table</h2>
@@ -251,7 +251,7 @@ footer a.link{color:var(--saffron);font-weight:600}
       <button aria-label="View Ankara style"><img data-slot="ankara" src="" alt="Ankara style" loading="lazy"></button>
       <button aria-label="View lace gown"><img data-slot="asoebi" src="https://media-api.xogrp.com/images/f7465fb9-5671-48e5-b417-051e5cf9bb71~rs_768.h-cr_0.0.1080.1440" alt="Lace gown" loading="lazy"></button>
       <button aria-label="View Agbada"><img data-slot="agbada" src="https://i.etsystatic.com/21267747/r/il/ee03b0/2295602510/il_1080xN.2295602510_3dy5.jpg" alt="Agbada" loading="lazy"></button>
-      <button aria-label="View tailor at work"><img data-slot="tailor" src="" alt="Tailor at work" loading="lazy"></button>
+      <button aria-label="View steam press stoning machine"><img data-slot="tailor" src="" alt="Steam press stoning machine" loading="lazy"></button>
     </div>
   </div>
 </section>
@@ -298,8 +298,8 @@ footer a.link{color:var(--saffron);font-weight:600}
 
 <script>
 const PHOTOS = {
-  ankara: "watermarked_img_13758469300793434324.jpg",
-  tailor: "watermarked_img_15667177083454833543.jpg"
+  ankara: "ankara.jpg",
+  tailor: ""
 };
 
 function makePatternDataUri(bg, accent, label) {
@@ -323,7 +323,7 @@ const FALLBACKS = {
   ankara: makePatternDataUri('#A61E4D', '#F2A900', 'ANKARA COUTURE'),
   asoebi: makePatternDataUri('#14213D', '#F2A900', 'BRIDAL & ASO-EBI'),
   agbada: makePatternDataUri('#0B1429', '#F2A900', 'AGBADA & KAFTAN'),
-  tailor: makePatternDataUri('#14213D', '#1FA855', 'LAGOS ATELIER')
+  tailor: makePatternDataUri('#14213D', '#1FA855', 'STEAM PRESS')
 };
 
 document.querySelectorAll('img[data-slot]').forEach(img => {
