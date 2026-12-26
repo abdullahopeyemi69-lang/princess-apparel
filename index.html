@@ -27,10 +27,8 @@ a{color:inherit;text-decoration:none}
 .wrap{max-width:1180px;margin:0 auto;padding:0 5%}
 section{padding:96px 0}
 
-/* subtle kente/ankara accent strip */
 .kente-bar{height:6px;background:repeating-linear-gradient(90deg,var(--saffron) 0 24px,var(--hibiscus) 24px 40px,var(--indigo) 40px 68px,#1FA855 68px 80px)}
 
-/* buttons */
 .btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:999px;font-weight:600;font-size:1rem;border:2px solid transparent;cursor:pointer;font-family:inherit;transition:transform .2s,background .2s,color .2s}
 .btn:hover{transform:translateY(-2px)}
 .btn-wa{background:var(--wa);color:#fff}
@@ -41,7 +39,6 @@ section{padding:96px 0}
 .btn-line{border-color:var(--indigo);color:var(--indigo);padding:11px 22px;font-size:.95rem}
 .btn-line:hover{background:var(--indigo);color:#fff}
 
-/* header */
 header{position:sticky;top:0;z-index:50;background:rgba(247,245,242,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;justify-content:space-between;height:70px}
 .brand{font-family:'Fraunces',serif;font-weight:700;font-size:1.45rem;color:var(--indigo);display:flex;align-items:center;gap:10px}
@@ -53,7 +50,6 @@ nav .btn{padding:10px 22px;color:#fff;background:var(--indigo)}
 nav .btn:hover{background:var(--hibiscus);color:#fff}
 .menu-btn{display:none;background:none;border:0;font-size:1.7rem;color:var(--indigo);cursor:pointer;padding:6px}
 
-/* hero: adire indigo-dye inspired pattern */
 .hero{background:
   radial-gradient(circle at 20% 30%,rgba(255,255,255,.07) 0 3px,transparent 4px) 0 0/46px 46px,
   radial-gradient(circle at 70% 70%,rgba(242,169,0,.12) 0 2px,transparent 3px) 0 0/46px 46px,
@@ -68,7 +64,6 @@ nav .btn:hover{background:var(--hibiscus);color:#fff}
 .arch{aspect-ratio:4/5;border-radius:999px 999px 18px 18px;overflow:hidden;border:4px solid var(--saffron);background:linear-gradient(160deg,var(--hibiscus),var(--indigo));box-shadow:18px 18px 0 rgba(0,0,0,.25)}
 .arch img{width:100%;height:100%;object-fit:cover;display:block}
 
-/* collections */
 .head{max-width:640px;margin-bottom:52px}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:28px}
 .card{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
@@ -81,19 +76,16 @@ nav .btn:hover{background:var(--hibiscus);color:#fff}
 .price{font-weight:600;color:var(--hibiscus);font-size:1.1rem}
 .price small{display:block;color:var(--muted);font-weight:400;font-size:.8rem}
 
-/* process */
 .steps{background:var(--paper);border-block:1px solid var(--line)}
 .step-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:36px;counter-reset:s;padding:0;margin:0;list-style:none}
 .step-list li{counter-increment:s;position:relative;padding-top:58px}
 .step-list li::before{content:counter(s);position:absolute;top:0;left:0;width:44px;height:44px;border-radius:50%;background:var(--indigo);color:var(--saffron);font-family:'Fraunces',serif;font-weight:700;font-size:1.2rem;display:grid;place-items:center}
 .step-list h3{font-size:1.2rem;margin-bottom:6px}
 
-/* about */
 .split{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
 .photo{aspect-ratio:1/1;border-radius:18px;overflow:hidden;background:linear-gradient(160deg,var(--indigo),var(--hibiscus));box-shadow:-16px 16px 0 var(--saffron)}
 .photo img{width:100%;height:100%;object-fit:cover;display:block}
 
-/* gallery */
 .gallery{background:var(--ink);color:#fff}
 .gallery h2{color:#fff}.gallery p{color:#AEB6CC}
 .g-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
@@ -105,7 +97,6 @@ nav .btn:hover{background:var(--hibiscus);color:#fff}
 .lightbox img{max-width:100%;max-height:88vh;border-radius:12px;border:3px solid var(--saffron)}
 .lb-x{position:absolute;top:18px;right:22px;background:none;border:0;color:#fff;font-size:2.4rem;cursor:pointer;line-height:1}
 
-/* faq + form */
 .faq details{background:var(--paper);border:1px solid var(--line);border-radius:14px;margin-bottom:12px}
 .faq summary{padding:18px 22px;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px;color:var(--indigo)}
 .faq summary::-webkit-details-marker{display:none}
@@ -118,14 +109,12 @@ nav .btn:hover{background:var(--hibiscus);color:#fff}
 .field input,.field textarea{width:100%;padding:14px;border:1px solid #CFCBC3;border-radius:10px;font:inherit;background:#FBFAF8;color:var(--text)}
 .field input:focus,.field textarea:focus{outline:none;border-color:var(--indigo);box-shadow:0 0 0 3px rgba(20,33,61,.15);background:#fff}
 
-/* footer */
 footer{background:var(--indigo);color:#CBD2E4;padding:60px 0 30px;text-align:center}
 footer h3{color:#fff;font-size:1.8rem}
 footer p{margin-inline:auto;color:#CBD2E4}
 footer a.link{color:var(--saffron);font-weight:600}
 .legal{margin-top:34px;padding-top:20px;border-top:1px solid rgba(255,255,255,.15);font-size:.88rem}
 
-/* floating */
 .wa-float{position:fixed;right:22px;bottom:22px;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;z-index:60;box-shadow:0 8px 22px rgba(0,0,0,.28);transition:transform .2s}
 .wa-float:hover{transform:scale(1.08)}
 .wa-float svg{width:32px;height:32px;fill:#fff}
@@ -308,13 +297,11 @@ footer a.link{color:var(--saffron);font-weight:600}
 </div>
 
 <script>
-// Put your hosted URLs (or local filenames next to index.html) here:
 const PHOTOS = {
-  ankara: "", // e.g. "https://i.ibb.co/xxxx/ankara.jpg"
-  tailor: "", // e.g. "https://i.ibb.co/xxxx/tailor.jpg"
+  ankara: "watermarked_img_13758469300793434324.jpg",
+  tailor: "watermarked_img_15667177083454833543.jpg"
 };
 
-// African geometric SVG fallbacks (used when src is empty or fails to load)
 function makePatternDataUri(bg, accent, label) {
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
     <defs>
@@ -352,7 +339,6 @@ document.querySelectorAll('img[data-slot]').forEach(img => {
   }
 });
 
-// Mobile menu
 const menuBtn = document.getElementById('menuBtn');
 const nav = document.getElementById('nav');
 menuBtn.addEventListener('click', () => {
@@ -364,7 +350,6 @@ nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
   menuBtn.setAttribute('aria-expanded', 'false');
 }));
 
-// Lightbox
 const lb = document.getElementById('lb');
 const lbImg = document.getElementById('lbImg');
 const lbX = document.getElementById('lbX');
@@ -381,7 +366,6 @@ lb.addEventListener('click', (e) => {
   if (e.target === lb) lb.classList.remove('show');
 });
 
-// WhatsApp form
 document.getElementById('waForm').addEventListener('submit', (e) => {
   e.preventDefault();
   const name = document.getElementById('name').value.trim();
@@ -394,5 +378,3 @@ document.getElementById('waForm').addEventListener('submit', (e) => {
 </script>
 </body>
 </html>
-
-```
